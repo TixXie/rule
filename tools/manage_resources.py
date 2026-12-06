@@ -7,7 +7,8 @@ import urllib.parse
 from restore_rewrites import load_sources, verified_body
 
 BASE = 'https://raw.githubusercontent.com/TixXie/rule/quantumultx/'
-EXTERNAL = {'kokoryh/Script', 'Keywos/rule', 'ishowshu/qx', 'wf021325/qx', 'KOP-XIAO/QuantumultX'}
+EXTERNAL = {'kokoryh/Script'}
+PERSONAL_SNAPSHOTS = {'Keywos/rule', 'ishowshu/qx', 'wf021325/qx', 'KOP-XIAO/QuantumultX'}
 
 
 def identify(url):
@@ -35,11 +36,12 @@ def import_resources(repo, sources, licenses):
         row = {**item, 'repository': origin, 'ref': ref}
         row.pop('url', None)
         if origin in EXTERNAL:
-            row.update({'hosting': 'upstream_pinned', 'managed_url': item['fixed_url'], 'reason': '未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库'})
+            row.update({'hosting': 'upstream_pinned', 'managed_url': item['fixed_url'], 'reason': '上游README明确禁止Fork；按用户条件继续保留原作者固定链接'})
         else:
             texts = license_rows.get(origin)
-            if not texts:
+            if not texts and origin not in PERSONAL_SNAPSHOTS:
                 raise ValueError('Missing preserved license: ' + origin)
+            texts = texts or []
             data = verified_body(source_rows[item['original_url']], sources)
             if hashlib.sha256(data).hexdigest() != item['sha256']:
                 raise ValueError('Resource pin mismatch')
@@ -56,7 +58,8 @@ def import_resources(repo, sources, licenses):
                                 '- Revision/tag: '+ref, '- Complete source: https://github.com/'+origin+'/archive/'+ref+'.tar.gz',
                                 '- 文件保持审计快照原字节；未修改业务逻辑。',
                                 '- 各文件及内嵌第三方组件的原声明继续适用；不把整个聚合仓库重新授权。',
-                                '- 版本标签附件的源码与许可见上游对应版本，许可证原文见本目录。', ''])
+                                '- 版本标签附件的源码与许可见上游对应版本；有明确许可证的保留许可证原文。',
+                                '- '+('未找到完整文件的明确许可证，也未发现明确拒绝分发；按使用者要求保存个人用途快照，不推断或新增授权。' if not texts else '按上游原许可证保留快照。'), ''])
             (parent/'UPSTREAM.md').write_text(notice)
             row.update({'hosting': 'self_hosted_snapshot', 'path': path.as_posix(), 'managed_url': BASE+path.as_posix(),
                         'licenses': [text['path'] for text in texts], 'bytes': len(data)})

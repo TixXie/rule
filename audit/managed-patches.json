@@ -15,10 +15,13 @@
   },
   {
     "name": "tix-mock-4db3272649.js",
-    "path": "scripts/patches/63ba0dbe40d89168/tix-mock-4db3272649.js",
-    "sha256": "63ba0dbe40d89168ebd40203406e37c667095311f4a52ad63aae650ebc5c6f88",
-    "bytes": 473,
-    "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/63ba0dbe40d89168/tix-mock-4db3272649.js"
+    "path": "scripts/patches/ec4b3e88c8be22ad/tix-mock-4db3272649.js",
+    "sha256": "ec4b3e88c8be22adabf9cb4fbafd773164e4e97027f5457fc5416d1d8f9b71e0",
+    "bytes": 524,
+    "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/ec4b3e88c8be22ad/tix-mock-4db3272649.js",
+    "previous_urls": [
+      "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/63ba0dbe40d89168/tix-mock-4db3272649.js"
+    ]
   },
   {
     "name": "tix-youtube-request-path.js",

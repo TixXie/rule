@@ -2,7 +2,7 @@
 
 分支：`quantumultx`。普通流量 **IX 优先、自建直连自动备用、机场手动**；AI 美国出口始终手选。
 
-日常功能版现在使用[统一资源管理](audit/MANAGED_RESOURCES.md)：规则、86个上游脚本快照和4个自有补丁在本仓库维护；6个许可不明的资源仍用原作者固定版本并明确列入清单。无私人资料的远程资源模板见`managed.conf.template`。下方`main.conf.template`仍保留为精简排错版。
+日常使用[远程优先版](audit/MANAGED_RESOURCES.md)：两个远程分流资源、一个远程重写资源；本地仅保留私网、个人例外、冲突优先规则和末尾兜底。91个上游资源快照及4个自有补丁在本仓库维护；只有明确禁止Fork的12306脚本仍用原作者固定版本。无私人资料的模板见`managed.conf.template`。下方`main.conf.template`仍保留为精简排错版。
 
 ## 文件分工
 

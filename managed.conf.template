@@ -1,9 +1,9 @@
 # TixXie QX 统一管理模板；不含私人节点认证、订阅地址或证书。
-# 通过 tools/build_qx.py 注入本机私人资料后生成可导入配置。
+# 私有主配置使用tools/build_remote_first_qx.py生成；此文件保留节点/证书等占位符。
 # 优先级：IX -> 自建直连；机场和 AI 均手动。
 
 [general]
-resource_parser_url=https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js
+resource_parser_url=https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js
 server_check_url=https://www.gstatic.com/generate_204
 server_check_timeout=5000
 
@@ -36,6 +36,7 @@ static=TikTok, 美国节点, 机场美国手选
 @@PRIVATE_NODES@@
 
 [filter_remote]
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/CustomRoutes.list, tag=TixXie补充分流, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/Managed.list, tag=TixXie统一分流, update-interval=86400, opt-parser=false, enabled=true
 
 [filter_local]

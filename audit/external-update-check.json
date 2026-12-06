@@ -1,0 +1,53 @@
+{
+  "comparison": "当前上游默认分支原文与已固定版本SHA256对比；不是文件最后修改时间",
+  "resources": [
+    {
+      "original_url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js",
+      "latest_url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js",
+      "sha256": "00dbc1ded3cb2a4f084d862ed38e2aae335a95132368112083b2f3fd8fb9c28d",
+      "previous_sha256": "00dbc1ded3cb2a4f084d862ed38e2aae335a95132368112083b2f3fd8fb9c28d",
+      "changed": false,
+      "bytes": 354494
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+      "latest_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js",
+      "sha256": "b729d3f27bcb4992b7dc8d82ef7563af7b2a1380976f55975166f68defe3c393",
+      "previous_sha256": "b729d3f27bcb4992b7dc8d82ef7563af7b2a1380976f55975166f68defe3c393",
+      "changed": false,
+      "bytes": 17300
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Keywos/rule/main/mocks/reject-img.gif",
+      "latest_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/mocks/reject-img.gif",
+      "sha256": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
+      "previous_sha256": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
+      "changed": false,
+      "bytes": 42
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js",
+      "latest_url": "https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js",
+      "sha256": "d76d0a65d975a523ad4bb62c5d90dc9898a5a93ad79cf03dea01150705792b20",
+      "previous_sha256": "d76d0a65d975a523ad4bb62c5d90dc9898a5a93ad79cf03dea01150705792b20",
+      "changed": false,
+      "bytes": 7810
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js",
+      "latest_url": "https://raw.githubusercontent.com/kokoryh/Script/d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d/js/12306.js",
+      "sha256": "676fe92784297b1ec93e0dc128597af3e38f42e9a37772cbdb9bda4ab9eed3dd",
+      "previous_sha256": "676fe92784297b1ec93e0dc128597af3e38f42e9a37772cbdb9bda4ab9eed3dd",
+      "changed": false,
+      "bytes": 357
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js",
+      "latest_url": "https://raw.githubusercontent.com/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js",
+      "sha256": "d6d03a94e85607a4355d9bc0eaed16319cf5872f79e6dc6e4d668fa6d1578ecb",
+      "previous_sha256": "d6d03a94e85607a4355d9bc0eaed16319cf5872f79e6dc6e4d668fa6d1578ecb",
+      "changed": false,
+      "bytes": 32686
+    }
+  ]
+}

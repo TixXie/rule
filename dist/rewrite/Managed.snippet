@@ -1,5 +1,4 @@
-# 功能保留版重写；来源见audit/feature-resource-lock.json及managed-resources.json。
-# 不附带个人调试域名或MITM证书；启用前应核对自己的解密范围。
+# 9组功能保留重写；不包含私人MITM主机名或证书。
 # 模块：定位
 ^https?:\/\/(?:gs-loc(?:-cn)?\.apple\.com|gsp-ssl\.ls\.apple\.com|bluedot\.is\.autonavi\.com(?:\.gds\.alibabadns\.com)?)\/clls\/wloc url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc.js
 ^https?:\/\/gs-loc(-cn)?\.apple\.com\/wloc-settings\/save url script-echo-response https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc-settings.js
@@ -191,7 +190,7 @@
 ^https?:\/\/api\.caijingmobile\.com\/(ad|advert)\/ url reject
 ^https?:\/\/api3\.cls\.cn\/v1\/boot\/ad url reject
 ^https?:\/\/gg\.caixin\.com\/s\?z=caixin&op=1&c=3362 url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/caixin/caixinAd.js
-^https?:\/\/wrapper\.cyapi\.cn\/v1\/activity\? url script-echo-response https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/63ba0dbe40d89168/tix-mock-4db3272649.js
+^https?:\/\/wrapper\.cyapi\.cn\/v1\/activity\? url script-echo-response https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/ec4b3e88c8be22ad/tix-mock-4db3272649.js
 ^https?:\/\/api\.caiyunapp\.com\/v1\/activity url reject-dict
 ^https:\/\/starplucker\.cyapi\.cn\/v3\/config\/cypage\/(home|home_activity)\/conditions\/local url reject-dict
 ^http:\/\/.+\/amdc\/mobileDispatch %E8%8F%9C%E9%B8%9F%E8%A3%B9%E8%A3%B9* url-and-header reject
@@ -1212,13 +1211,13 @@ https?:\/\/interface\d?\.music\.163\.com\/w?e?api\/(side-bar\/mini-program\/musi
 https?:\/\/interface\d?\.music\.163\.com\/eapi\/(resource\/comments?\/musiciansaid|community\/friends\/fans-group\/artist\/group\/get|user\/sub\/artist|music\/songshare\/text\/recommend\/get|mine\/applet\/redpoint|resniche\/position\/play\/new\/get) url reject-dict
 https?:\/\/interface\d?\.music\.163.com\/w?e?api\/(search\/(chart|default|rcmd\/keyword|specialkeyword)|resource-exposure\/|activity\/bonus\/playpage\/time\/query) url reject-dict
 https?:\/\/interface\d?\.music\.163.com\/eapi\/(mlivestream\/entrance\/playpage|link\/(position\/show\/strategy|scene\/show)|ios\/version|v\d\/content\/exposure\/comment\/banner) url reject-dict
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/(batch|v\d\/resource\/comment\/floor\/get) url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/link\/home\/framework\/tab url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/(homepage\/block\/page|link\/page\/rcmd\/(resource\/show|block\/resource\/multi\/refresh)) url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/link\/page\/discovery\/resource\/show url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/song\/play\/more\/list\/v\d url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/link\/position\/show\/resource url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
-https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/user\/follow\/users\/mixed\/get url script-response-body https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/(batch|v\d\/resource\/comment\/floor\/get) url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/link\/home\/framework\/tab url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/(homepage\/block\/page|link\/page\/rcmd\/(resource\/show|block\/resource\/multi\/refresh)) url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/link\/page\/discovery\/resource\/show url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/song\/play\/more\/list\/v\d url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/link\/position\/show\/resource url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
+https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/user\/follow\/users\/mixed\/get url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js
 ^https?:\/\/api\.wfdata\.club\/v\d\/yesfeng\/(infoCenterAd|yesList) url reject
 ^https?:\/\/thor\.weidian\.com\/ares\/home\.splash url reject-200
 ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad url response-body advertisement response-body fmz200
@@ -1291,13 +1290,13 @@ https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/user\/follow\/users\/mix
 ^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.fun\.follow\.often\.visit url jsonjq-response-body '.data.sections = []'
 ^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.circle\.myself\.banner\/1\.0 url jsonjq-response-body '.data.bannerList = []'
 ^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.circle\.visited\/1\.0 url jsonjq-response-body '.data.visitedCircleList = []'
-^https:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.home\.nextfresh\/ url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
-^https:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.home\/ url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
-^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.idle\.user\.page\.my\.adapter\/ url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
-^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.home\.circle\.list\/1\.0 url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
-^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.nearby\.itemdetail\.enter\/1\.0 url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
-^https:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlemtopsearch\.search\/ url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
-^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.flow\.plat\.section url script-response-body https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.home\.nextfresh\/ url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.home\/ url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.idle\.user\.page\.my\.adapter\/ url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.home\.circle\.list\/1\.0 url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.nearby\.itemdetail\.enter\/1\.0 url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlemtopsearch\.search\/ url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
+^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.flow\.plat\.section url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js
 ^https?:\/\/.+?\.(pipi|fuli|xiang(jiao|xiang))apps\.com\/(ucp\/index|getGlobalData|(\/|)vod\/reqplay\/) url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/QuantumultX/File/xjsp.js
 ^https?:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_STARTUP url reject-dict
 ^https?:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_DEVICE url reject-dict
@@ -1628,7 +1627,7 @@ http:\/\/.+\.gamersky.com/.+/lists/getListElements url jsonjq-response-body '.li
 ^https?:\/\/adapi\.izuiyou\.com\/ url reject
 ^https?:\/\/(syh|www)\.zybang\.com\/adx\/ url reject-200
 # 模块：京东比价
-^https?:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html url script-response-body https://raw.githubusercontent.com/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js
+^https?:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html url script-response-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js
 ^https?:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu$ url script-request-body https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/6cd3ef7006cc8d9b/tix-mmb-capture.js
 # 模块：Sub Store
 ^https?:\/\/sub\.store\/((download)|api\/(preview|sync|(utils\/node-info))) url script-analyze-echo-response https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/sub-store-org/Sub-Store/2.44.40/sub-store-1.min.js

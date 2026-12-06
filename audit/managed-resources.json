@@ -77,7 +77,7 @@
       "ref": "d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d",
       "hosting": "upstream_pinned",
       "managed_url": "https://raw.githubusercontent.com/kokoryh/Script/d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d/js/12306.js",
-      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+      "reason": "上游README明确禁止Fork；按用户条件继续保留原作者固定链接"
     },
     {
       "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/51card.js",
@@ -1096,9 +1096,10 @@
       "kind": "rewrite_script",
       "repository": "Keywos/rule",
       "ref": "a06d921d370ad6fca9e972a3f76e64d90bc8cfae",
-      "hosting": "upstream_pinned",
-      "managed_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js",
-      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js",
+      "licenses": []
     },
     {
       "original_url": "https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js",
@@ -1141,9 +1142,10 @@
       "kind": "rewrite_script",
       "repository": "ishowshu/qx",
       "ref": "22455a93cdd536e039c6fa7dc6d66301fea2d1a2",
-      "hosting": "upstream_pinned",
-      "managed_url": "https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js",
-      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js",
+      "licenses": []
     },
     {
       "original_url": "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/xjsp.js",
@@ -1362,9 +1364,10 @@
       "kind": "rewrite_script",
       "repository": "wf021325/qx",
       "ref": "63a66cfc05f0b041a8fc878d7de97fab2cd8e927",
-      "hosting": "upstream_pinned",
-      "managed_url": "https://raw.githubusercontent.com/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js",
-      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js",
+      "licenses": []
     },
     {
       "original_url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js",
@@ -1438,9 +1441,10 @@
       "kind": "passive_data",
       "repository": "Keywos/rule",
       "ref": "a06d921d370ad6fca9e972a3f76e64d90bc8cfae",
-      "hosting": "upstream_pinned",
-      "managed_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/mocks/reject-img.gif",
-      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/mocks/reject-img.gif",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/mocks/reject-img.gif",
+      "licenses": []
     },
     {
       "sha256": "00dbc1ded3cb2a4f084d862ed38e2aae335a95132368112083b2f3fd8fb9c28d",
@@ -1451,9 +1455,10 @@
       "kind": "subscription_parser",
       "repository": "KOP-XIAO/QuantumultX",
       "ref": "6d6c524109d60e57a188576e15d97028af967791",
-      "hosting": "upstream_pinned",
-      "managed_url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js",
-      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js",
+      "licenses": []
     }
   ],
   "update_policy": "人工更新快照并重审；不从上游自动覆盖，不执行下载内容。",
