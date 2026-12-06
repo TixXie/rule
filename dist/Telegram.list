@@ -1,0 +1,33 @@
+# QX 原生三字段规则；由 tools/compile_rules.py 从仓库源列表生成。
+# 源列表的作者和来源注释保留在仓库根目录；本文件不是第三方脚本。
+# Source: Telegram.list
+# Policy: 社交媒体
+host-suffix, cdn-telegram.org, 社交媒体
+host-suffix, comments.app, 社交媒体
+host-suffix, graph.org, 社交媒体
+host-suffix, legra.ph, 社交媒体
+host-suffix, quiz.directory, 社交媒体
+host-suffix, t.me, 社交媒体
+host-suffix, tdesktop.com, 社交媒体
+host-suffix, telegra.ph, 社交媒体
+host-suffix, telegram.dog, 社交媒体
+host-suffix, telegram.me, 社交媒体
+host-suffix, telegram.org, 社交媒体
+host-suffix, telegram.space, 社交媒体
+host-suffix, telegram-cdn.org, 社交媒体
+host-suffix, telesco.pe, 社交媒体
+host-suffix, tg.dev, 社交媒体
+ip-cidr, 91.108.56.0/22, 社交媒体
+ip-cidr, 91.108.4.0/22, 社交媒体
+ip-cidr, 91.108.8.0/22, 社交媒体
+ip-cidr, 91.108.16.0/22, 社交媒体
+ip-cidr, 91.108.12.0/22, 社交媒体
+ip-cidr, 149.154.160.0/20, 社交媒体
+ip-cidr, 91.105.192.0/23, 社交媒体
+ip-cidr, 91.108.20.0/22, 社交媒体
+ip-cidr, 185.76.151.0/24, 社交媒体
+ip6-cidr, 2001:b28:f23d::/48, 社交媒体
+ip6-cidr, 2001:b28:f23f::/48, 社交媒体
+ip6-cidr, 2001:67c:4e8::/48, 社交媒体
+ip6-cidr, 2001:b28:f23c::/48, 社交媒体
+ip6-cidr, 2a0a:f280::/32, 社交媒体

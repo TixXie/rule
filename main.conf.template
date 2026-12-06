@@ -1,0 +1,58 @@
+# TixXie QX 主配置模板，不含节点认证、订阅地址或证书。
+# 通过 tools/build_qx.py 注入本机私人资料后生成可导入配置。
+# 优先级：IX -> 自建直连；机场和 AI 均手动。
+
+[general]
+resource_parser_url=@@PARSER_URL@@
+server_check_url=https://www.gstatic.com/generate_204
+server_check_timeout=5000
+
+[dns]
+server=223.6.6.6
+server=119.29.29.29
+
+[policy]
+available=自动选择, @@SELF_NODES@@
+available=美国节点, @@US_AUTO_NODES@@
+static=自建手选, @@SELF_NODES@@
+static=OpenAI, @@US_MANUAL_NODES@@, 机场美国手选, reject
+static=机场手选, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@METADATA_REGEX@@
+static=机场美国手选, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@US_REGEX@@
+static=Final, 自动选择, 自建手选, 机场手选, reject
+static=流媒体, 自动选择, 美国节点, 机场手选
+static=其他国外流媒体, 流媒体, 自动选择, 机场手选
+static=社交媒体, 自动选择, 美国节点, 机场手选
+static=国内影音, direct, 机场手选, 自建手选
+static=机场专线, 自动选择, 机场手选
+static=苹果服务, direct, 自动选择, 机场手选
+static=广告拦截, reject, direct
+static=iOS更新, @@IOS_UPDATE_DEFAULT@@
+static=TikTok, 美国节点, 机场美国手选
+
+[server_remote]
+@@PRIVATE_SUBSCRIPTIONS@@
+
+[server_local]
+@@PRIVATE_NODES@@
+
+[filter_remote]
+@@AUDITED_RULE_RESOURCES@@
+
+[filter_local]
+@@PRIVATE_EXCEPTIONS@@
+geoip, cn, direct
+final, Final
+
+[rewrite_remote]
+# 第三方重写默认不启用；审查结果见 audit/SECURITY_REVIEW.md。
+
+[rewrite_local]
+# 地区改写属于可选功能，安全默认配置不启用。
+
+[mitm]
+hostname=
+skip_validating_cert=false
+@@PRIVATE_CERTIFICATE@@
+
+[task_local]
+# 普通主备由原生 available 实现，无新增健康检查任务。

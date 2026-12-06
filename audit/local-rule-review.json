@@ -1,0 +1,126 @@
+[
+  {
+    "file": "Advertising.list",
+    "rules": 968,
+    "syntax_issues": [],
+    "duplicates": [
+      {
+        "first": 138,
+        "duplicate": 139,
+        "rule": "DOMAIN-SUFFIX,adtongji.xyz"
+      },
+      {
+        "first": 535,
+        "duplicate": 536,
+        "rule": "DOMAIN-SUFFIX,tuitiger.com"
+      }
+    ],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Apple.list",
+    "rules": 20,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "CN.list",
+    "rules": 16,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Direct.list",
+    "rules": 58,
+    "syntax_issues": [],
+    "duplicates": [
+      {
+        "first": 52,
+        "duplicate": 56,
+        "rule": "DOMAIN,update.googleapis.com"
+      }
+    ],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Google.list",
+    "rules": 2,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Media.list",
+    "rules": 241,
+    "syntax_issues": [],
+    "duplicates": [
+      {
+        "first": 25,
+        "duplicate": 27,
+        "rule": "DOMAIN-SUFFIX,p-cdn.us"
+      },
+      {
+        "first": 71,
+        "duplicate": 72,
+        "rule": "DOMAIN,dmqdd6hw24ucf.cloudfront.net"
+      },
+      {
+        "first": 131,
+        "duplicate": 277,
+        "rule": "DOMAIN,edge.api.brightcove.com"
+      }
+    ],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "OpenAI.list",
+    "rules": 36,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Proxy.list",
+    "rules": 469,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Telegram.list",
+    "rules": 29,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "TikTok.list",
+    "rules": 10,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "Tracking.list",
+    "rules": 91,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "WeChat.list",
+    "rules": 18,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  },
+  {
+    "file": "iOSUpdate.list",
+    "rules": 4,
+    "syntax_issues": [],
+    "duplicates": [],
+    "executable_markers_in_active_rules": []
+  }
+]

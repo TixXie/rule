@@ -1,0 +1,1463 @@
+{
+  "profile": "managed_resources",
+  "base_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/",
+  "resources": [
+    {
+      "original_url": "https://raw.githubusercontent.com/Yu9191/wloc/refs/heads/main/dist/wloc.js",
+      "fixed_url": "https://raw.githubusercontent.com/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc.js",
+      "sha256": "a1b361e60f0b434585260fb59c65d1ddbe3bff89ace3639f592e7d8af432b3c1",
+      "bytes": 41180,
+      "tag": "wloc.js",
+      "kind": "rewrite_script",
+      "repository": "Yu9191/wloc",
+      "ref": "2644722da7f61256786686983b4fb8500904de8b",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Yu9191/wloc/refs/heads/main/dist/wloc-settings.js",
+      "fixed_url": "https://raw.githubusercontent.com/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc-settings.js",
+      "sha256": "cbff047a7f42055615ee19e208ddfc2ec66833e6f2b75555eac84f1c299a66cf",
+      "bytes": 13198,
+      "tag": "wloc-settings.js",
+      "kind": "rewrite_script",
+      "repository": "Yu9191/wloc",
+      "ref": "2644722da7f61256786686983b4fb8500904de8b",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc-settings.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Yu9191/wloc/2644722da7f61256786686983b4fb8500904de8b/dist/wloc-settings.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/response.bundle.js",
+      "fixed_url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/response.bundle.js",
+      "sha256": "ce1db90d77c44fce972db0c2e319845fc1d6a276d41d772c0294882e59d7f999",
+      "bytes": 286476,
+      "tag": "response.bundle.js",
+      "kind": "rewrite_script",
+      "repository": "NSRingo/WeatherKit",
+      "ref": "v3.3.2",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/NSRingo/WeatherKit/v3.3.2/response.bundle.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/NSRingo/WeatherKit/v3.3.2/response.bundle.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/request.bundle.js",
+      "fixed_url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/request.bundle.js",
+      "sha256": "da05af299dd2172e1c25a2bff349cdda268114ee7fc43340cc48da29c76ea033",
+      "bytes": 180133,
+      "tag": "request.bundle.js",
+      "kind": "rewrite_script",
+      "repository": "NSRingo/WeatherKit",
+      "ref": "v3.3.2",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/NSRingo/WeatherKit/v3.3.2/request.bundle.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/NSRingo/WeatherKit/v3.3.2/request.bundle.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js",
+      "fixed_url": "https://raw.githubusercontent.com/kokoryh/Script/d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d/js/12306.js",
+      "sha256": "676fe92784297b1ec93e0dc128597af3e38f42e9a37772cbdb9bda4ab9eed3dd",
+      "bytes": 357,
+      "tag": "12306.js",
+      "kind": "rewrite_script",
+      "repository": "kokoryh/Script",
+      "ref": "d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d",
+      "hosting": "upstream_pinned",
+      "managed_url": "https://raw.githubusercontent.com/kokoryh/Script/d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d/js/12306.js",
+      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/51card.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/51card.js",
+      "sha256": "5f3708e56c28a2e7fec50f90f8b6768ed0e6b3d7b354bef0e32fd21f7a57a6c2",
+      "bytes": 536,
+      "tag": "51card.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/51card.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/51card.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/555Ad.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/555Ad.js",
+      "sha256": "9d8d59fe3cbd5bdeffe80c580fa210a94432bfedc6cb5e018feda761dcbcf681",
+      "bytes": 360,
+      "tag": "555Ad.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/555Ad.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/555Ad.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cainiao/cainiao.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cainiao/cainiao.js",
+      "sha256": "76fe899db1e045aaff2d71d6ff3c58cb665bac52a5996ff20e56079a02a6451c",
+      "bytes": 4973,
+      "tag": "cainiao.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cainiao/cainiao.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cainiao/cainiao.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/myBlockAds.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/myBlockAds.js",
+      "sha256": "4cf62100424886068a5470daecec319e93ccd034c647d79a9daaa72bbbc341bb",
+      "bytes": 7652,
+      "tag": "myBlockAds.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/myBlockAds.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/myBlockAds.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/adrive/adrive.js",
+      "sha256": "9d31582028a31ea605e69d09aa9e33949e57050006a8e0f3deb79b1c89933acd",
+      "bytes": 1105,
+      "tag": "adrive.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/adrive/adrive.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/adrive/adrive.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cnftp.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cnftp.js",
+      "sha256": "4a95ce816c3e0bbaddf99e76c0f4b5ae3adb74318b9509e24ace40b675f11954",
+      "bytes": 31606,
+      "tag": "cnftp.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cnftp.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cnftp.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/baidumap.js",
+      "sha256": "26b1b805a73f0c4992e4b92025e09e5e3df18dd99f761ff690df925a323ad694",
+      "bytes": 80326,
+      "tag": "baidumap.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/baidumap.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/baidumap.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-json.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/tieba-json.js",
+      "sha256": "91040c0d5bf906357829d8df344a3bdce00b59e6c24f255e54a2ef7a46d04c69",
+      "bytes": 9971,
+      "tag": "tieba-json.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/tieba-json.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/tieba-json.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-proto.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/tieba-proto.js",
+      "sha256": "6015d737870b6d89c38a0181479ed715e07d11b5a2c3746f96f95e25835e8610",
+      "bytes": 97069,
+      "tag": "tieba-proto.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/tieba-proto.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/tieba-proto.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/bohe/bohe_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/bohe/bohe_ads.js",
+      "sha256": "493534355c02be962e06a75ad7eb51b1918c5c347122f40663ae9bc39a64cc1e",
+      "bytes": 956,
+      "tag": "bohe_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/bohe/bohe_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/bohe/bohe_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/bilibiliManga.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/bilibiliManga.js",
+      "sha256": "17035efc2c7b5d367a5f6e70ca2e0f7f23aa342c9edb3bf044587e5ee073f261",
+      "bytes": 2295,
+      "tag": "bilibiliManga.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/bilibiliManga.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/bilibiliManga.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/blued.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/blued.js",
+      "sha256": "5b39cca2a3debe6a73083f7781b6b0eb47d91755f597169db34109db3813a172",
+      "bytes": 246,
+      "tag": "blued.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/blued.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/blued.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/caixin/caixinAd.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/caixin/caixinAd.js",
+      "sha256": "0366e7eb1ffc341c472304e526f93bf6104a1cda668c85f50e8798fe0f035e4d",
+      "bytes": 1710,
+      "tag": "caixinAd.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/caixin/caixinAd.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/caixin/caixinAd.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/dianping.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/dianping.js",
+      "sha256": "78971da6855858d1a6737872209cfc0aaaf7755fbe8da19f4115a03591820252",
+      "bytes": 2257,
+      "tag": "dianping.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/dianping.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/dianping.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/didi/didiAds.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/didi/didiAds.js",
+      "sha256": "c4f17a8ca8b27e15b7332460c83b5ba19aeded4c21e8f31beff8cefc54425ab7",
+      "bytes": 2745,
+      "tag": "didiAds.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/didi/didiAds.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/didi/didiAds.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/dianyinglieshou.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/dianyinglieshou.js",
+      "sha256": "50926e7d5f53278d37e0dc2d66b8159a1813537708c88b231159cfa2b201f198",
+      "bytes": 1137,
+      "tag": "dianyinglieshou.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/dianyinglieshou.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/dianyinglieshou.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ddxq.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/ddxq.js",
+      "sha256": "8ae52e7bccc43facf64dc9edaf8e6e1c1da564c6bbab242fb9e51a304e3a0b16",
+      "bytes": 1836,
+      "tag": "ddxq.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/ddxq.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/ddxq.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/NobyDa/Script/master/Bahamut/BahamutAnimeAds.js",
+      "fixed_url": "https://raw.githubusercontent.com/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/Bahamut/BahamutAnimeAds.js",
+      "sha256": "7be309316b34c0272bdfef7ababd2219e79e3c85d38b525fa97e3ae409c40252",
+      "bytes": 1860,
+      "tag": "BahamutAnimeAds.js",
+      "kind": "rewrite_script",
+      "repository": "NobyDa/Script",
+      "ref": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/Bahamut/BahamutAnimeAds.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/Bahamut/BahamutAnimeAds.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/wechatApplet.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/wechatApplet.js",
+      "sha256": "4e0a57585f4ce16bc2f655ec104d1b25d9d42864b78f3ca893b48e7c9e487bed",
+      "bytes": 5966,
+      "tag": "wechatApplet.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/wechatApplet.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/wechatApplet.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/fly.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/fly.js",
+      "sha256": "9642b1436e2ad10a35cb40ba33b8b1b5c72047a8d1bdfaaa87600cf3d6c1cd41",
+      "bytes": 488,
+      "tag": "fly.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/fly.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/fly.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/flyert.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/flyert.js",
+      "sha256": "9f7b49651ad956ae5fd7a17ad120c486c4f228ae2f7cfab21fcb4fccedfe2d98",
+      "bytes": 842,
+      "tag": "flyert.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/flyert.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/flyert.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/fenbi.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/fenbi.js",
+      "sha256": "bc6eff20278e7244bb5d11fd8698aa4195471f0df3cc68a28c598b8f60c232d5",
+      "bytes": 826,
+      "tag": "fenbi.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/fenbi.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/fenbi.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/foliday.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/foliday.js",
+      "sha256": "9e48b618be78330bbcd1d29e56bc5a407414d12a03a158a4d559f7857c74b976",
+      "bytes": 972,
+      "tag": "foliday.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/foliday.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/foliday.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/umetrip/umetrip_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/umetrip/umetrip_ads.js",
+      "sha256": "7a0f7976a4b8f47649684cc382832e425610e924e0fdc11ea2e06b1ebd2cbacf",
+      "bytes": 215,
+      "tag": "umetrip_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/umetrip/umetrip_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/umetrip/umetrip_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/freshippo.js",
+      "sha256": "97dad0a100688bb0cfa6cadec714e4962b5232e6cbbf75eab70d282318d17dee",
+      "bytes": 2852,
+      "tag": "freshippo.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/freshippo.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/freshippo.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/huifutianxia_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/huifutianxia_ads.js",
+      "sha256": "5a97f31585d436c36413301a16b4862f62481923caf63f44b1e39eb3b7d1b11f",
+      "bytes": 322,
+      "tag": "huifutianxia_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/huifutianxia_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/huifutianxia_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ithome/ithome.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/ithome/ithome.js",
+      "sha256": "afa7249bf854abe582d6c6b73e0297d24a8ee2221db0982c8cb4ce90bb0d4872",
+      "bytes": 1311,
+      "tag": "ithome.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/ithome/ithome.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/ithome/ithome.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ccblife.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/ccblife.js",
+      "sha256": "d4017e1658d35309671deda236c0e0bcc560fa604796562d2b39fcc6f69b4958",
+      "bytes": 3262,
+      "tag": "ccblife.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/ccblife.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/ccblife.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/alicdn.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/alicdn.js",
+      "sha256": "e6ff8a29a82508abff43eab1e85c7d518002c6d810f5458d1b78a8219fc4cdcf",
+      "bytes": 604,
+      "tag": "alicdn.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/alicdn.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/alicdn.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jingdong.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/jingdong/jingdong.js",
+      "sha256": "3e7cc975f8985a4d2dbdbdefc405d0e3e6c9c07bf3c5361da1ecae206b6c04a1",
+      "bytes": 10303,
+      "tag": "jingdong.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/jingdong/jingdong.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/jingdong/jingdong.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingxiAd.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/jingxiAd.js",
+      "sha256": "aa125c2689fba2cdd3ff1eb5aeb9e43bde2b1abab546cfcafdb67bd647d47b94",
+      "bytes": 285,
+      "tag": "jingxiAd.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/jingxiAd.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/jingxiAd.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/coolapk.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/coolapk.js",
+      "sha256": "58002f35b6ed5dbcb277e4571f231cc5491d9cd2d04f72ad9c63d4b35b15c003",
+      "bytes": 2473,
+      "tag": "coolapk.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/coolapk.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/coolapk.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/kuwo/kuwo.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/kuwo/kuwo.js",
+      "sha256": "d5119438070518dcd250dba9d678d85b063db97db3a52bdce2ae34760469ae8a",
+      "bytes": 4640,
+      "tag": "kuwo.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/kuwo/kuwo.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/kuwo/kuwo.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/quark.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/quark.js",
+      "sha256": "a80632f4308d8971f2ee1b42cb1b2c3b72c90ec5619ed33849fcc0fcbf0f1bcc",
+      "bytes": 14279,
+      "tag": "quark.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/quark.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/quark.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/adsense.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/adsense.js",
+      "sha256": "171f97bb25c6cb29aeb134acdddca5c96b06e0e70a6e4f670914eba1c8f3b662",
+      "bytes": 2354,
+      "tag": "adsense.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/adsense.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/adsense.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/keep.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/keep.js",
+      "sha256": "4efaba25017ff63e2e39e7fa55fac425e38262576bb31fe487b98ce5fce37f92",
+      "bytes": 12394,
+      "tag": "keep.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/keep.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/keep.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lvtusuishenting/ltsst-ad.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/lvtusuishenting/ltsst-ad.js",
+      "sha256": "d056e2f2ecb0a48ce09e324e7c5296b8e4fe54b0fbad0c68173bbd7717f3da49",
+      "bytes": 869,
+      "tag": "ltsst-ad.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/lvtusuishenting/ltsst-ad.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/lvtusuishenting/ltsst-ad.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lawson.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/lawson.js",
+      "sha256": "ebf5ba4051ffeca870f3f0a15e6c9042649931c8d2b267e3bb51ef0545e3fb93",
+      "bytes": 1847,
+      "tag": "lawson.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/lawson.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/lawson.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mafengwo.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/mafengwo.js",
+      "sha256": "9944c174ff0270e9b4cb9a0b8ebf8b40d1a9232b633d7fbee57c171eda6397ea",
+      "bytes": 1044,
+      "tag": "mafengwo.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/mafengwo.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/mafengwo.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mdb.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/mdb.js",
+      "sha256": "f50cef7a5f3b3e3179f9c5a93f2ab937dd72d83ca4dc2c9e8a66937c38e3e9ab",
+      "bytes": 738,
+      "tag": "mdb.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/mdb.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/mdb.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/maimai/maimai_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/maimai/maimai_ads.js",
+      "sha256": "cdd9424de68aa4aad03ba5fda672ccf5e3d3344ee3886e72848bfb7b30977c28",
+      "bytes": 861,
+      "tag": "maimai_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/maimai/maimai_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/maimai/maimai_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/mlxx/mlxx.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/mlxx/mlxx.js",
+      "sha256": "7c22e8836f2e9247755180d094d2700e5bb6d10d70cfd042ebc463eb501e8416",
+      "bytes": 2295,
+      "tag": "mlxx.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/mlxx/mlxx.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/mlxx/mlxx.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/meiyou/meiyou_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/meiyou/meiyou_ads.js",
+      "sha256": "5bfa31920f176ec0a992d6dfd3ee68d3ea3e416597f87af622665fe6b8cb626a",
+      "bytes": 13949,
+      "tag": "meiyou_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/meiyou/meiyou_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/meiyou/meiyou_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/miguvideo/miguvideo_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/miguvideo/miguvideo_ads.js",
+      "sha256": "869200a4759c7a9f3f89359fb36275121b0de0ae9772c5f0ce9765a5fcbec999",
+      "bytes": 13377,
+      "tag": "miguvideo_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/miguvideo/miguvideo_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/miguvideo/miguvideo_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/PupuSplashAds.js",
+      "sha256": "187189b01bd11dbd3fa992428facf680e73f26e5267cfe45dc24f53b788d9215",
+      "bytes": 1799,
+      "tag": "PupuSplashAds.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/PupuSplashAds.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/PupuSplashAds.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/qmai.js",
+      "sha256": "b6823b14feaba4600fdc73438d91b35f1c5b166da3177b70da19dc97f850ce65",
+      "bytes": 2092,
+      "tag": "qmai.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/qmai.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/qmai.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/qidian.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/qidian.js",
+      "sha256": "e599a063040ecb222ad5d4f8666157ef1ee31495aef6d87fb13453dce46f5c19",
+      "bytes": 5761,
+      "tag": "qidian.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/qidian.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/qidian.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/51job.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/51job.js",
+      "sha256": "85e2b927da9a653691d954775adbab6160e24ca8e6117b779d27c1924bec1af0",
+      "bytes": 1169,
+      "tag": "51job.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/51job.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/51job.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/QuDa.js",
+      "sha256": "a388141caa03a22decbe518fbdd670c806f0893a540daed142c9b0ba37636bd3",
+      "bytes": 267,
+      "tag": "QuDa.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/QuDa.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/QuDa.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/rrtv_json.js",
+      "sha256": "4202921945c0ba616133ca833b034954c3b3b5f328199c809065ce25d16446a7",
+      "bytes": 25962,
+      "tag": "rrtv_json.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/rrtv_json.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/rrtv_json.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/reddit.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/reddit.js",
+      "sha256": "3178f057b758e8e5fa20477c8abde707fa367482f63553be833773dd33aec3ed",
+      "bytes": 742,
+      "tag": "reddit.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/reddit.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/reddit.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/smzdm_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/smzdm/smzdm_ads.js",
+      "sha256": "8e8b27474b277b334b1b37b14b412330485140b0df1cb77112f66fa043c550db",
+      "bytes": 1210,
+      "tag": "smzdm_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/smzdm/smzdm_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/smzdm/smzdm_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/Smzdm.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/smzdm/Smzdm.js",
+      "sha256": "611b9fa8cb1022622d1df9a2952b0f0fa1a001069b5666cce7e09b87dbec8dff",
+      "bytes": 3220,
+      "tag": "Smzdm.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/smzdm/Smzdm.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/smzdm/Smzdm.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soda.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/soda.js",
+      "sha256": "a252569a8ff6317abedd2714fb4932d631cc07ce857a403aa88a83818661b78e",
+      "bytes": 220,
+      "tag": "soda.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/soda.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/soda.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/req_replace_body.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/template/req_replace_body.js",
+      "sha256": "90adc7374f0c9a62b25bbea2027570e2c08002130bca22d909607fcfca642c70",
+      "bytes": 353,
+      "tag": "req_replace_body.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/template/req_replace_body.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/template/req_replace_body.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soul/soul_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/soul/soul_ads.js",
+      "sha256": "a2987051900998f971fa9f9eba9b1ab96fa15fcfbc1848f7c96afa0dd038bdf1",
+      "bytes": 15235,
+      "tag": "soul_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/soul/soul_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/soul/soul_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-qx-header.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-qx-header.js",
+      "sha256": "77267bc9bdcc8a2bc8eb1e70fffaeee0fb0c097a076bc9040b6c430acf051f3c",
+      "bytes": 135,
+      "tag": "spotify-qx-header.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-qx-header.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-qx-header.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-proto.js",
+      "sha256": "2e6850e888d092905c766f0bbedc4b4afb9a712330970cc1265105d7fb4995d0",
+      "bytes": 71920,
+      "tag": "spotify-proto.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-proto.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-proto.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-json.js",
+      "sha256": "41cf1074770cdef3948baa12ff4a8db9045d1cac888714c8b7e69909eb531bc9",
+      "bytes": 381,
+      "tag": "spotify-json.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-json.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/spotify-json.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/qq-news.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/qq-news.js",
+      "sha256": "98b921f278eae3f4d99751a35c2b0c867b9716bd20713da14859f4033f8c7394",
+      "bytes": 2283,
+      "tag": "qq-news.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/qq-news.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/qq-news.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/tuhu.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/tuhu.js",
+      "sha256": "d4a8f475d9c24107644eadce1736e2d0db68974129809ca7f05c77e48abe4561",
+      "bytes": 2610,
+      "tag": "tuhu.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/tuhu.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/tuhu.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/vgtime.js",
+      "sha256": "489f711e41734a6c9a8749d79923c3dc3930c63239fc7e97cb3e25a29c9eafd3",
+      "bytes": 292,
+      "tag": "vgtime.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/vgtime.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/vgtime.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/youdao/dict-youdao-ad.js",
+      "sha256": "07261d8faf3a9dd0591477679935b3a44fc1b044ed5ca849e01b04cc889f4c0c",
+      "bytes": 1202,
+      "tag": "dict-youdao-ad.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/youdao/dict-youdao-ad.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/youdao/dict-youdao-ad.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+      "fixed_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js",
+      "sha256": "b729d3f27bcb4992b7dc8d82ef7563af7b2a1380976f55975166f68defe3c393",
+      "bytes": 17300,
+      "tag": "wyres.js",
+      "kind": "rewrite_script",
+      "repository": "Keywos/rule",
+      "ref": "a06d921d370ad6fca9e972a3f76e64d90bc8cfae",
+      "hosting": "upstream_pinned",
+      "managed_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/script/wy/js/wyres.js",
+      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js",
+      "fixed_url": "https://raw.githubusercontent.com/zZPiglet/Task/0a70fbe27dfb072dac29423d661ed3c47cf66aab/asset/UnblockURLinWeChat.js",
+      "sha256": "79098ac4d2eb7932c9b2b45ac7891469703626855e5d13ab4374af52cc48983e",
+      "bytes": 86443,
+      "tag": "UnblockURLinWeChat.js",
+      "kind": "rewrite_script",
+      "repository": "zZPiglet/Task",
+      "ref": "0a70fbe27dfb072dac29423d661ed3c47cf66aab",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zZPiglet/Task/0a70fbe27dfb072dac29423d661ed3c47cf66aab/asset/UnblockURLinWeChat.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zZPiglet/Task/0a70fbe27dfb072dac29423d661ed3c47cf66aab/asset/UnblockURLinWeChat.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/wnbz.js",
+      "fixed_url": "https://raw.githubusercontent.com/Sliverkiss/QuantumultX/89b9ae1c9e1554976464e6b56739fc80d390bdb1/AdBlock/xmApp/wnbz.js",
+      "sha256": "b4c4a10fbb15268d20b1c2dd69c842494029f7bd8eb691add5db105ce087cbef",
+      "bytes": 604,
+      "tag": "wnbz.js",
+      "kind": "rewrite_script",
+      "repository": "Sliverkiss/QuantumultX",
+      "ref": "89b9ae1c9e1554976464e6b56739fc80d390bdb1",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Sliverkiss/QuantumultX/89b9ae1c9e1554976464e6b56739fc80d390bdb1/AdBlock/xmApp/wnbz.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Sliverkiss/QuantumultX/89b9ae1c9e1554976464e6b56739fc80d390bdb1/AdBlock/xmApp/wnbz.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js",
+      "fixed_url": "https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js",
+      "sha256": "d76d0a65d975a523ad4bb62c5d90dc9898a5a93ad79cf03dea01150705792b20",
+      "bytes": 7810,
+      "tag": "goofish.js",
+      "kind": "rewrite_script",
+      "repository": "ishowshu/qx",
+      "ref": "22455a93cdd536e039c6fa7dc6d66301fea2d1a2",
+      "hosting": "upstream_pinned",
+      "managed_url": "https://raw.githubusercontent.com/ishowshu/qx/22455a93cdd536e039c6fa7dc6d66301fea2d1a2/script/goofish.js",
+      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/xjsp.js",
+      "fixed_url": "https://raw.githubusercontent.com/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/QuantumultX/File/xjsp.js",
+      "sha256": "6fc5d0aa5b7d70febfc7081b95d16f15cf1664767286a9ca0c5939d5c8187859",
+      "bytes": 1889,
+      "tag": "xjsp.js",
+      "kind": "rewrite_script",
+      "repository": "NobyDa/Script",
+      "ref": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/QuantumultX/File/xjsp.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/NobyDa/Script/0b8d083d444f4476700cb9d5d059c07b42da85eb/QuantumultX/File/xjsp.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/xiaohongshu/xiaohongshu.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/xiaohongshu/xiaohongshu.js",
+      "sha256": "318d89bce1117edb26a93b383804e195649ec4674a04efa9e3ddb4ef7f34b498",
+      "bytes": 28643,
+      "tag": "xiaohongshu.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/xiaohongshu/xiaohongshu.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/xiaohongshu/xiaohongshu.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/xmApp.js",
+      "fixed_url": "https://raw.githubusercontent.com/Sliverkiss/QuantumultX/89b9ae1c9e1554976464e6b56739fc80d390bdb1/AdBlock/xmApp/xmApp.js",
+      "sha256": "319c650370f0c4086a6aea0f0d9efa0677c4ac9829d07830218dac69c174164a",
+      "bytes": 340,
+      "tag": "xmApp.js",
+      "kind": "rewrite_script",
+      "repository": "Sliverkiss/QuantumultX",
+      "ref": "89b9ae1c9e1554976464e6b56739fc80d390bdb1",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Sliverkiss/QuantumultX/89b9ae1c9e1554976464e6b56739fc80d390bdb1/AdBlock/xmApp/xmApp.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Sliverkiss/QuantumultX/89b9ae1c9e1554976464e6b56739fc80d390bdb1/AdBlock/xmApp/xmApp.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/xiaotucc.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/xiaotucc.js",
+      "sha256": "197bc64c8ddf1188d1b876d7b980d5708a0bdb79a01be51a9f3b14adc936cc9d",
+      "bytes": 340,
+      "tag": "xiaotucc.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/xiaotucc.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/xiaotucc.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/usmile.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/usmile.js",
+      "sha256": "afe656ce07d169fb9baf4d4484f77b0861341a88950fb64182cd30b45f70ce95",
+      "bytes": 739,
+      "tag": "usmile.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/usmile.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/usmile.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/yx.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/yx.js",
+      "sha256": "7a85dc4dabb4c048a2c9231c17580df96d94c478479a54e3be33346c64e7d6ec",
+      "bytes": 134,
+      "tag": "yx.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/yx.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/yx.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Maasea/sgmodule/refs/heads/master/Script/Youtube/youtube.response.js",
+      "fixed_url": "https://raw.githubusercontent.com/Maasea/sgmodule/65075cdb388fc5e3094afd7e7314c67b243f3525/Script/Youtube/youtube.response.js",
+      "sha256": "f98483d5f5017514f82502253c0db5ce2d4ffb7839887aa2cadc22666f5a7f12",
+      "bytes": 132973,
+      "tag": "youtube.response.js",
+      "kind": "rewrite_script",
+      "repository": "Maasea/sgmodule",
+      "ref": "65075cdb388fc5e3094afd7e7314c67b243f3525",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/Maasea/sgmodule/65075cdb388fc5e3094afd7e7314c67b243f3525/Script/Youtube/youtube.response.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/Maasea/sgmodule/65075cdb388fc5e3094afd7e7314c67b243f3525/Script/Youtube/youtube.response.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhangshanggongjiao.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhangshanggongjiao.js",
+      "sha256": "ee4e5a1ee5ce0817e0787578f7dd47874c65e9bd02bfda4b27527d4f6d59a44c",
+      "bytes": 688,
+      "tag": "zhangshanggongjiao.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhangshanggongjiao.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhangshanggongjiao.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cmschina/cmschina.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cmschina/cmschina.js",
+      "sha256": "0d65a79b61b6ef85c88110538e21ca4f5aafe9b7acc6c3272b17ef7361c2c8b6",
+      "bytes": 408,
+      "tag": "cmschina.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cmschina/cmschina.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cmschina/cmschina.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhihu/zhihu.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhihu/zhihu.js",
+      "sha256": "544fd88207b9d7005bb5cf427a1994028f91a95a65fde3db72a501983bff99f4",
+      "bytes": 7358,
+      "tag": "zhihu.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhihu/zhihu.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhihu/zhihu.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/airchina.js",
+      "fixed_url": "https://raw.githubusercontent.com/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/airchina.js",
+      "sha256": "b3ad5ac0f6bd2a53b93aa5476cb97d7dcc386952ee1f7fae48f4a9ce98f1a2eb",
+      "bytes": 808,
+      "tag": "airchina.js",
+      "kind": "rewrite_script",
+      "repository": "zirawell/R-Store",
+      "ref": "9349e6defe4a5888a27bb9bb4297ddb55bcc15b0",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/airchina.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/zirawell/R-Store/9349e6defe4a5888a27bb9bb4297ddb55bcc15b0/Res/Scripts/AntiAd/airchina.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/picc/picc_ads.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/picc/picc_ads.js",
+      "sha256": "07e5fa66a0efe225b0dae2beaab83a9f1f9ad4dd6d3748d571156db8e324300c",
+      "bytes": 609,
+      "tag": "picc_ads.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/picc/picc_ads.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/picc/picc_ads.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhuanzhuan/zhuanzhuan.js",
+      "fixed_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhuanzhuan/zhuanzhuan.js",
+      "sha256": "b8498e51290e0d0e83018d216b9cf44d602cef5392c39a509ca576c06937efaf",
+      "bytes": 1020,
+      "tag": "zhuanzhuan.js",
+      "kind": "rewrite_script",
+      "repository": "fmz200/wool_scripts",
+      "ref": "c8aed7e67d9f9e9359b6fe9409b11d53392e07fc",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhuanzhuan/zhuanzhuan.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhuanzhuan/zhuanzhuan.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js",
+      "fixed_url": "https://raw.githubusercontent.com/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js",
+      "sha256": "d6d03a94e85607a4355d9bc0eaed16319cf5872f79e6dc6e4d668fa6d1578ecb",
+      "bytes": 32686,
+      "tag": "jd_price.js",
+      "kind": "rewrite_script",
+      "repository": "wf021325/qx",
+      "ref": "63a66cfc05f0b041a8fc878d7de97fab2cd8e927",
+      "hosting": "upstream_pinned",
+      "managed_url": "https://raw.githubusercontent.com/wf021325/qx/63a66cfc05f0b041a8fc878d7de97fab2cd8e927/js/jd_price.js",
+      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+    },
+    {
+      "original_url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js",
+      "fixed_url": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.40/sub-store-1.min.js",
+      "sha256": "a01ec0ff6ee9ff951c72f4ad1afbd0f18d1d2021e357b9c6271e7bb7f529f408",
+      "bytes": 1355992,
+      "tag": "sub-store-1.min.js",
+      "kind": "rewrite_script",
+      "repository": "sub-store-org/Sub-Store",
+      "ref": "2.44.40",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/sub-store-org/Sub-Store/2.44.40/sub-store-1.min.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/sub-store-org/Sub-Store/2.44.40/sub-store-1.min.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js",
+      "fixed_url": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.40/sub-store-0.min.js",
+      "sha256": "d0c0f9a03b8fdd2534ea1cae489d144007930ef4b8c0d1db210fac0cf9e20c92",
+      "bytes": 1366861,
+      "tag": "sub-store-0.min.js",
+      "kind": "rewrite_script",
+      "repository": "sub-store-org/Sub-Store",
+      "ref": "2.44.40",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/sub-store-org/Sub-Store/2.44.40/sub-store-0.min.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/sub-store-org/Sub-Store/2.44.40/sub-store-0.min.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/chavy.boxjs.js",
+      "fixed_url": "https://raw.githubusercontent.com/chavyleung/scripts/bfab3c906f3d5d126e9094f15730e025f7f32128/box/chavy.boxjs.js",
+      "sha256": "24ab4513d9b210d3921f87660175ddf408f2c4728a01ecb391082e82d8f8ffa6",
+      "bytes": 52473,
+      "tag": "chavy.boxjs.js",
+      "kind": "rewrite_script",
+      "repository": "chavyleung/scripts",
+      "ref": "bfab3c906f3d5d126e9094f15730e025f7f32128",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/chavyleung/scripts/bfab3c906f3d5d126e9094f15730e025f7f32128/box/chavy.boxjs.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/chavyleung/scripts/bfab3c906f3d5d126e9094f15730e025f7f32128/box/chavy.boxjs.js",
+      "licenses": [
+        "LICENSE"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/app2smile/rules/master/js/youtube.js",
+      "fixed_url": "https://raw.githubusercontent.com/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/youtube.js",
+      "sha256": "366643a9bd121ed5d63003f1a5196e83c5b0ac5d427be63559f4770a32f52b39",
+      "bytes": 105995,
+      "tag": "youtube.js",
+      "kind": "rewrite_script",
+      "repository": "app2smile/rules",
+      "ref": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "hosting": "self_hosted_snapshot",
+      "path": "vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/youtube.js",
+      "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/app2smile/rules/df6366a7024e0b3f0aa3510c5b791eea6f3cba89/js/youtube.js",
+      "licenses": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "original_url": "https://raw.githubusercontent.com/Keywos/rule/main/mocks/reject-img.gif",
+      "fixed_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/mocks/reject-img.gif",
+      "sha256": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
+      "bytes": 42,
+      "kind": "passive_data",
+      "repository": "Keywos/rule",
+      "ref": "a06d921d370ad6fca9e972a3f76e64d90bc8cfae",
+      "hosting": "upstream_pinned",
+      "managed_url": "https://raw.githubusercontent.com/Keywos/rule/a06d921d370ad6fca9e972a3f76e64d90bc8cfae/mocks/reject-img.gif",
+      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+    },
+    {
+      "sha256": "00dbc1ded3cb2a4f084d862ed38e2aae335a95132368112083b2f3fd8fb9c28d",
+      "bytes": 354494,
+      "purpose": "Legacy airport subscription conversion only; reviewed source snapshot; no custom sfilter/srename in supplied subscriptions",
+      "original_url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js",
+      "fixed_url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js",
+      "kind": "subscription_parser",
+      "repository": "KOP-XIAO/QuantumultX",
+      "ref": "6d6c524109d60e57a188576e15d97028af967791",
+      "hosting": "upstream_pinned",
+      "managed_url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js",
+      "reason": "未找到覆盖该文件的明确分发许可；集中管理版本，不复制进公开仓库"
+    }
+  ],
+  "update_policy": "人工更新快照并重审；不从上游自动覆盖，不执行下载内容。",
+  "limitations": [
+    "业务接口、管理工具的远程界面和用户自行安装的扩展不属于静态镜像；不承诺所有网络访问都由本仓库提供。"
+  ]
+}

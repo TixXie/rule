@@ -1,0 +1,638 @@
+[
+  {
+    "tag": "resource_parser_url",
+    "url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js",
+    "sha256": "00dbc1ded3cb2a4f084d862ed38e2aae335a95132368112083b2f3fd8fb9c28d",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "geo_location_checker",
+    "url": "https://raw.githubusercontent.com/limbopro/QuantumultX/master/Scripts/IP_API.js",
+    "sha256": "02126b05e5f69c4606dbbe7f9168b0e685c6708bce9cfa7e6cc4ecb2b607bba7",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "京东比价",
+    "url": "https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js",
+    "sha256": "d6d03a94e85607a4355d9bc0eaed16319cf5872f79e6dc6e4d668fa6d1578ecb",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "wloc.js",
+    "url": "https://raw.githubusercontent.com/Yu9191/wloc/refs/heads/main/dist/wloc.js",
+    "sha256": "a1b361e60f0b434585260fb59c65d1ddbe3bff89ace3639f592e7d8af432b3c1",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "wloc-settings.js",
+    "url": "https://raw.githubusercontent.com/Yu9191/wloc/refs/heads/main/dist/wloc-settings.js",
+    "sha256": "cbff047a7f42055615ee19e208ddfc2ec66833e6f2b75555eac84f1c299a66cf",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "response.bundle.js",
+    "url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/response.bundle.js",
+    "sha256": "ce1db90d77c44fce972db0c2e319845fc1d6a276d41d772c0294882e59d7f999",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "request.bundle.js",
+    "url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/request.bundle.js",
+    "sha256": "da05af299dd2172e1c25a2bff349cdda268114ee7fc43340cc48da29c76ea033",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "12306.js",
+    "url": "https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js",
+    "sha256": "676fe92784297b1ec93e0dc128597af3e38f42e9a37772cbdb9bda4ab9eed3dd",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "51card.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/51card.js",
+    "sha256": "5f3708e56c28a2e7fec50f90f8b6768ed0e6b3d7b354bef0e32fd21f7a57a6c2",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "555Ad.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/555Ad.js",
+    "sha256": "9d8d59fe3cbd5bdeffe80c580fa210a94432bfedc6cb5e018feda761dcbcf681",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "cainiao.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cainiao/cainiao.js",
+    "sha256": "76fe899db1e045aaff2d71d6ff3c58cb665bac52a5996ff20e56079a02a6451c",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "myBlockAds.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/myBlockAds.js",
+    "sha256": "4cf62100424886068a5470daecec319e93ccd034c647d79a9daaa72bbbc341bb",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "adrive.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js",
+    "sha256": "9d31582028a31ea605e69d09aa9e33949e57050006a8e0f3deb79b1c89933acd",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "cnftp.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cnftp.js",
+    "sha256": "4a95ce816c3e0bbaddf99e76c0f4b5ae3adb74318b9509e24ace40b675f11954",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "baidumap.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js",
+    "sha256": "26b1b805a73f0c4992e4b92025e09e5e3df18dd99f761ff690df925a323ad694",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "tieba-json.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-json.js",
+    "sha256": "91040c0d5bf906357829d8df344a3bdce00b59e6c24f255e54a2ef7a46d04c69",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "tieba-proto.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-proto.js",
+    "sha256": "6015d737870b6d89c38a0181479ed715e07d11b5a2c3746f96f95e25835e8610",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "bohe_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/bohe/bohe_ads.js",
+    "sha256": "493534355c02be962e06a75ad7eb51b1918c5c347122f40663ae9bc39a64cc1e",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "bilibiliManga.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/bilibiliManga.js",
+    "sha256": "17035efc2c7b5d367a5f6e70ca2e0f7f23aa342c9edb3bf044587e5ee073f261",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "blued.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/blued.js",
+    "sha256": "5b39cca2a3debe6a73083f7781b6b0eb47d91755f597169db34109db3813a172",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "caixinAd.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/caixin/caixinAd.js",
+    "sha256": "0366e7eb1ffc341c472304e526f93bf6104a1cda668c85f50e8798fe0f035e4d",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "dianping.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/dianping.js",
+    "sha256": "78971da6855858d1a6737872209cfc0aaaf7755fbe8da19f4115a03591820252",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "didiAds.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/didi/didiAds.js",
+    "sha256": "c4f17a8ca8b27e15b7332460c83b5ba19aeded4c21e8f31beff8cefc54425ab7",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "dianyinglieshou.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/dianyinglieshou.js",
+    "sha256": "50926e7d5f53278d37e0dc2d66b8159a1813537708c88b231159cfa2b201f198",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "ddxq.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ddxq.js",
+    "sha256": "8ae52e7bccc43facf64dc9edaf8e6e1c1da564c6bbab242fb9e51a304e3a0b16",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "BahamutAnimeAds.js",
+    "url": "https://raw.githubusercontent.com/NobyDa/Script/master/Bahamut/BahamutAnimeAds.js",
+    "sha256": "7be309316b34c0272bdfef7ababd2219e79e3c85d38b525fa97e3ae409c40252",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "wechatApplet.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/wechatApplet.js",
+    "sha256": "4e0a57585f4ce16bc2f655ec104d1b25d9d42864b78f3ca893b48e7c9e487bed",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "fly.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/fly.js",
+    "sha256": "9642b1436e2ad10a35cb40ba33b8b1b5c72047a8d1bdfaaa87600cf3d6c1cd41",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "flyert.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/flyert.js",
+    "sha256": "9f7b49651ad956ae5fd7a17ad120c486c4f228ae2f7cfab21fcb4fccedfe2d98",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "fenbi.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/fenbi.js",
+    "sha256": "bc6eff20278e7244bb5d11fd8698aa4195471f0df3cc68a28c598b8f60c232d5",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "foliday.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/foliday.js",
+    "sha256": "9e48b618be78330bbcd1d29e56bc5a407414d12a03a158a4d559f7857c74b976",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "umetrip_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/umetrip/umetrip_ads.js",
+    "sha256": "7a0f7976a4b8f47649684cc382832e425610e924e0fdc11ea2e06b1ebd2cbacf",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "freshippo.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js",
+    "sha256": "97dad0a100688bb0cfa6cadec714e4962b5232e6cbbf75eab70d282318d17dee",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "huifutianxia_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/huifutianxia_ads.js",
+    "sha256": "5a97f31585d436c36413301a16b4862f62481923caf63f44b1e39eb3b7d1b11f",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "ithome.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ithome/ithome.js",
+    "sha256": "afa7249bf854abe582d6c6b73e0297d24a8ee2221db0982c8cb4ce90bb0d4872",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "ccblife.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ccblife.js",
+    "sha256": "d4017e1658d35309671deda236c0e0bcc560fa604796562d2b39fcc6f69b4958",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "alicdn.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/alicdn.js",
+    "sha256": "e6ff8a29a82508abff43eab1e85c7d518002c6d810f5458d1b78a8219fc4cdcf",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "jingdong.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jingdong.js",
+    "sha256": "3e7cc975f8985a4d2dbdbdefc405d0e3e6c9c07bf3c5361da1ecae206b6c04a1",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "jingxiAd.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingxiAd.js",
+    "sha256": "aa125c2689fba2cdd3ff1eb5aeb9e43bde2b1abab546cfcafdb67bd647d47b94",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "coolapk.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/coolapk.js",
+    "sha256": "58002f35b6ed5dbcb277e4571f231cc5491d9cd2d04f72ad9c63d4b35b15c003",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "kuwo.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/kuwo/kuwo.js",
+    "sha256": "d5119438070518dcd250dba9d678d85b063db97db3a52bdce2ae34760469ae8a",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "quark.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/quark.js",
+    "sha256": "a80632f4308d8971f2ee1b42cb1b2c3b72c90ec5619ed33849fcc0fcbf0f1bcc",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "adsense.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/adsense.js",
+    "sha256": "171f97bb25c6cb29aeb134acdddca5c96b06e0e70a6e4f670914eba1c8f3b662",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "keep.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/keep.js",
+    "sha256": "4efaba25017ff63e2e39e7fa55fac425e38262576bb31fe487b98ce5fce37f92",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "ltsst-ad.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lvtusuishenting/ltsst-ad.js",
+    "sha256": "d056e2f2ecb0a48ce09e324e7c5296b8e4fe54b0fbad0c68173bbd7717f3da49",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "lawson.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lawson.js",
+    "sha256": "ebf5ba4051ffeca870f3f0a15e6c9042649931c8d2b267e3bb51ef0545e3fb93",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "mafengwo.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mafengwo.js",
+    "sha256": "9944c174ff0270e9b4cb9a0b8ebf8b40d1a9232b633d7fbee57c171eda6397ea",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "mdb.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mdb.js",
+    "sha256": "f50cef7a5f3b3e3179f9c5a93f2ab937dd72d83ca4dc2c9e8a66937c38e3e9ab",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "maimai_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/maimai/maimai_ads.js",
+    "sha256": "cdd9424de68aa4aad03ba5fda672ccf5e3d3344ee3886e72848bfb7b30977c28",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "mlxx.js",
+    "url": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/mlxx/mlxx.js",
+    "sha256": "7c22e8836f2e9247755180d094d2700e5bb6d10d70cfd042ebc463eb501e8416",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "meiyou_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/meiyou/meiyou_ads.js",
+    "sha256": "5bfa31920f176ec0a992d6dfd3ee68d3ea3e416597f87af622665fe6b8cb626a",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "miguvideo_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/miguvideo/miguvideo_ads.js",
+    "sha256": "869200a4759c7a9f3f89359fb36275121b0de0ae9772c5f0ce9765a5fcbec999",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "PupuSplashAds.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js",
+    "sha256": "187189b01bd11dbd3fa992428facf680e73f26e5267cfe45dc24f53b788d9215",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "qmai.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js",
+    "sha256": "b6823b14feaba4600fdc73438d91b35f1c5b166da3177b70da19dc97f850ce65",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "qidian.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/qidian.js",
+    "sha256": "e599a063040ecb222ad5d4f8666157ef1ee31495aef6d87fb13453dce46f5c19",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "51job.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/51job.js",
+    "sha256": "85e2b927da9a653691d954775adbab6160e24ca8e6117b779d27c1924bec1af0",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "QuDa.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js",
+    "sha256": "a388141caa03a22decbe518fbdd670c806f0893a540daed142c9b0ba37636bd3",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "rrtv_json.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js",
+    "sha256": "4202921945c0ba616133ca833b034954c3b3b5f328199c809065ce25d16446a7",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "reddit.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/reddit.js",
+    "sha256": "3178f057b758e8e5fa20477c8abde707fa367482f63553be833773dd33aec3ed",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "smzdm_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/smzdm_ads.js",
+    "sha256": "8e8b27474b277b334b1b37b14b412330485140b0df1cb77112f66fa043c550db",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "Smzdm.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/Smzdm.js",
+    "sha256": "611b9fa8cb1022622d1df9a2952b0f0fa1a001069b5666cce7e09b87dbec8dff",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "soda.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soda.js",
+    "sha256": "a252569a8ff6317abedd2714fb4932d631cc07ce857a403aa88a83818661b78e",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "req_replace_body.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/req_replace_body.js",
+    "sha256": "90adc7374f0c9a62b25bbea2027570e2c08002130bca22d909607fcfca642c70",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "soul_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soul/soul_ads.js",
+    "sha256": "a2987051900998f971fa9f9eba9b1ab96fa15fcfbc1848f7c96afa0dd038bdf1",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "spotify-qx-header.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-qx-header.js",
+    "sha256": "77267bc9bdcc8a2bc8eb1e70fffaeee0fb0c097a076bc9040b6c430acf051f3c",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "spotify-proto.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js",
+    "sha256": "2e6850e888d092905c766f0bbedc4b4afb9a712330970cc1265105d7fb4995d0",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "spotify-json.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js",
+    "sha256": "41cf1074770cdef3948baa12ff4a8db9045d1cac888714c8b7e69909eb531bc9",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "qq-news.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/qq-news.js",
+    "sha256": "98b921f278eae3f4d99751a35c2b0c867b9716bd20713da14859f4033f8c7394",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "tuhu.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/tuhu.js",
+    "sha256": "d4a8f475d9c24107644eadce1736e2d0db68974129809ca7f05c77e48abe4561",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "vgtime.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js",
+    "sha256": "489f711e41734a6c9a8749d79923c3dc3930c63239fc7e97cb3e25a29c9eafd3",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "dict-youdao-ad.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js",
+    "sha256": "07261d8faf3a9dd0591477679935b3a44fc1b044ed5ca849e01b04cc889f4c0c",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "wyres.js",
+    "url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+    "sha256": "b729d3f27bcb4992b7dc8d82ef7563af7b2a1380976f55975166f68defe3c393",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "UnblockURLinWeChat.js",
+    "url": "https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js",
+    "sha256": "79098ac4d2eb7932c9b2b45ac7891469703626855e5d13ab4374af52cc48983e",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "wnbz.js",
+    "url": "https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/wnbz.js",
+    "sha256": "b4c4a10fbb15268d20b1c2dd69c842494029f7bd8eb691add5db105ce087cbef",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "goofish.js",
+    "url": "https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js",
+    "sha256": "d76d0a65d975a523ad4bb62c5d90dc9898a5a93ad79cf03dea01150705792b20",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "xjsp.js",
+    "url": "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/xjsp.js",
+    "sha256": "6fc5d0aa5b7d70febfc7081b95d16f15cf1664767286a9ca0c5939d5c8187859",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "xiaohongshu.js",
+    "url": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/xiaohongshu/xiaohongshu.js",
+    "sha256": "318d89bce1117edb26a93b383804e195649ec4674a04efa9e3ddb4ef7f34b498",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "xmApp.js",
+    "url": "https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/xmApp.js",
+    "sha256": "319c650370f0c4086a6aea0f0d9efa0677c4ac9829d07830218dac69c174164a",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "xiaotucc.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/xiaotucc.js",
+    "sha256": "197bc64c8ddf1188d1b876d7b980d5708a0bdb79a01be51a9f3b14adc936cc9d",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "usmile.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/usmile.js",
+    "sha256": "afe656ce07d169fb9baf4d4484f77b0861341a88950fb64182cd30b45f70ce95",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "yx.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/yx.js",
+    "sha256": "7a85dc4dabb4c048a2c9231c17580df96d94c478479a54e3be33346c64e7d6ec",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "youtube.response.js",
+    "url": "https://raw.githubusercontent.com/Maasea/sgmodule/refs/heads/master/Script/Youtube/youtube.response.js",
+    "sha256": "f98483d5f5017514f82502253c0db5ce2d4ffb7839887aa2cadc22666f5a7f12",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "zhangshanggongjiao.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhangshanggongjiao.js",
+    "sha256": "ee4e5a1ee5ce0817e0787578f7dd47874c65e9bd02bfda4b27527d4f6d59a44c",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "cmschina.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cmschina/cmschina.js",
+    "sha256": "0d65a79b61b6ef85c88110538e21ca4f5aafe9b7acc6c3272b17ef7361c2c8b6",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "zhihu.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhihu/zhihu.js",
+    "sha256": "544fd88207b9d7005bb5cf427a1994028f91a95a65fde3db72a501983bff99f4",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "airchina.js",
+    "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/airchina.js",
+    "sha256": "b3ad5ac0f6bd2a53b93aa5476cb97d7dcc386952ee1f7fae48f4a9ce98f1a2eb",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "picc_ads.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/picc/picc_ads.js",
+    "sha256": "07e5fa66a0efe225b0dae2beaab83a9f1f9ad4dd6d3748d571156db8e324300c",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "zhuanzhuan.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhuanzhuan/zhuanzhuan.js",
+    "sha256": "b8498e51290e0d0e83018d216b9cf44d602cef5392c39a509ca576c06937efaf",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "sub-store-1.min.js",
+    "url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js",
+    "sha256": "a01ec0ff6ee9ff951c72f4ad1afbd0f18d1d2021e357b9c6271e7bb7f529f408",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "sub-store-0.min.js",
+    "url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js",
+    "sha256": "d0c0f9a03b8fdd2534ea1cae489d144007930ef4b8c0d1db210fac0cf9e20c92",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "chavy.boxjs.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/chavy.boxjs.js",
+    "sha256": "24ab4513d9b210d3921f87660175ddf408f2c4728a01ecb391082e82d8f8ffa6",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "TF_Download.js",
+    "url": "https://gist.githubusercontent.com/NobyDa/9be418b93afc5e9c8a8f4d28ae403cf2/raw/TF_Download.js",
+    "sha256": "c4a470faadd6f7400685d8153fab3d3b4a4acb0f461ddaadcc2876f19b995cdf",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "youtube.js",
+    "url": "https://raw.githubusercontent.com/app2smile/rules/master/js/youtube.js",
+    "sha256": "366643a9bd121ed5d63003f1a5196e83c5b0ac5d427be63559f4770a32f52b39",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "Flightradar24.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/scripts/Flightradar24.js",
+    "sha256": "2d63591d0d397a07d5e3915ed2a8fa3041eddbe126689efd971c8811f86ccbe7",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "stay.js",
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/stay.js",
+    "sha256": "e3062b3d441e652e9c904ef96e979c17c2d1a6298123016e80a62bcb54d45e51",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "jd_price.js",
+    "url": "https://raw.githubusercontent.com/mw418/Loon/main/script/jd_price.js",
+    "sha256": "4265f76ce4466ce52b8b6c3fa7d037a17ce9a63fc5030ebf1dc879c2a707be43",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "boxjs.revert.caches.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/scripts/boxjs.revert.caches.js",
+    "sha256": "5a269f7d695cd6ab6fe9df7f0e384f055121489ad48e738874fbb433704de491",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "boxjs.revert.usercfgs.favapps.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/scripts/boxjs.revert.usercfgs.favapps.js",
+    "sha256": "6ced0c81fc1729c4185e2b3d1c0b20313a1cc07a4eaf9be810cc37d906af9dae",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "boxjs.revert.usercfgs.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/scripts/boxjs.revert.usercfgs.js",
+    "sha256": "23392fc58d629c6efd3b778b8d3a46518099a3424013898baaf403c8677d7c16",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "boxjs.revert.usercfgs.sessions.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/scripts/boxjs.revert.usercfgs.sessions.js",
+    "sha256": "f1edc9af5a65f612419f88f1e369961b53616be50b777cf76b773943b510853e",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "boxjs.revert.baks.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/scripts/boxjs.revert.baks.js",
+    "sha256": "26ab5b07fc1dcb07c694c48f124dc3b489f4fb1dd270828530fe298f131339ba",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "boxjs.revert.boxjs.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/scripts/boxjs.revert.boxjs.js",
+    "sha256": "8ddb65f8e9aef5bf35f760efa56ba248bdcc46724d585f3deac27e8cdc6b3d6e",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "box.switcher.js",
+    "url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/switcher/box.switcher.js",
+    "sha256": "75a7755b18b6fd7fb403f19df5cc3ac7894fb1ffd078715d6fcb067f286f2855",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "backup.js",
+    "url": "https://raw.githubusercontent.com/dompling/Script/master/gist/backup.js",
+    "sha256": "6cf70050b4b0e29044437c9b6630908aa7fc6523be1a885d06de2c50ddf54d29",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "restore.js",
+    "url": "https://raw.githubusercontent.com/dompling/Script/master/gist/restore.js",
+    "sha256": "d210658016f6bb97cc485456c515f06fef7ffeee1547bff3343219e569aae33b",
+    "syntax": "parsed_without_execution"
+  },
+  {
+    "tag": "commit.js",
+    "url": "https://raw.githubusercontent.com/dompling/Script/master/gist/commit.js",
+    "sha256": "0c8af0f19c6014633f0255f53f5426c96f019b6c9db542470c922d66b765975f",
+    "syntax": "parsed_without_execution"
+  }
+]

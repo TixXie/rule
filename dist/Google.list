@@ -1,0 +1,5 @@
+# QX 原生三字段规则；由 tools/compile_rules.py 从仓库源列表生成。
+# 源列表的作者和来源注释保留在仓库根目录；本文件不是第三方脚本。
+# Source: Google.list
+# Policy: 自动选择
+host, lens.l.google.com, 自动选择

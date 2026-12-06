@@ -1,0 +1,14 @@
+# QX 原生三字段规则；由 tools/compile_rules.py 从仓库源列表生成。
+# 源列表的作者和来源注释保留在仓库根目录；本文件不是第三方脚本。
+# Source: TikTok.list
+# Policy: TikTok
+host-suffix, byteoversea.com, TikTok
+host-suffix, ibytedtos.com, TikTok
+host-suffix, muscdn.com, TikTok
+host-suffix, musical.ly, TikTok
+host-suffix, tiktok.com, TikTok
+host-suffix, tik-tokapi.com, TikTok
+host-suffix, tiktokcdn.com, TikTok
+host-suffix, tiktokv.com, TikTok
+host-suffix, ttwstatic.com, TikTok
+host-keyword, tiktokcdn-, TikTok

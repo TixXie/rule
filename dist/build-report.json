@@ -1,0 +1,688 @@
+{
+  "WeChat.list": {
+    "source_sha256": "3404f16f0226b9e13e2bee7b22ed2c9d36efbaae3c4251a19457c3dabe43c746",
+    "native_rule_count": 18,
+    "findings": [
+      {
+        "line": 2,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "extended-matching"
+        ]
+      },
+      {
+        "line": 8,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 9,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 10,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 11,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 12,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 13,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 14,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 15,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 16,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 17,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 18,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 19,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 20,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 21,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 22,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 23,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 24,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      }
+    ]
+  },
+  "iOSUpdate.list": {
+    "source_sha256": "55b3f9fa91bb5e6e063d32948e7b924b4296a66fed5a52fd3a7d77fe9635e1dc",
+    "native_rule_count": 4,
+    "findings": []
+  },
+  "Direct.list": {
+    "source_sha256": "aa53909d1cd4d48a892b38abab3692cc742c9af4380a82adf3089c214d1ff11f",
+    "native_rule_count": 57,
+    "findings": [
+      {
+        "line": 31,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 32,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 33,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 56,
+        "rule": "DOMAIN,update.googleapis.com",
+        "action": "deduplicated"
+      }
+    ]
+  },
+  "Advertising.list": {
+    "source_sha256": "5b7e40320237b06780c3a59272ec42d357cd8c7662deb44c667408c9128e1fa8",
+    "native_rule_count": 966,
+    "findings": [
+      {
+        "line": 139,
+        "rule": "DOMAIN-SUFFIX,adtongji.xyz",
+        "action": "deduplicated"
+      },
+      {
+        "line": 536,
+        "rule": "DOMAIN-SUFFIX,tuitiger.com",
+        "action": "deduplicated"
+      },
+      {
+        "line": 762,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 763,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 764,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 765,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 1067,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 1068,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      }
+    ]
+  },
+  "Tracking.list": {
+    "source_sha256": "af64c9a390cd6910d0513972b783e3b43abed845fe518622ed7d295579b0d554",
+    "native_rule_count": 87,
+    "findings": [
+      {
+        "line": 67,
+        "rule": "DOMAIN,token.safebrowsing.apple",
+        "action": "excluded_from_native_output",
+        "reason": "不把安全浏览服务当作普通跟踪器阻断"
+      },
+      {
+        "line": 77,
+        "rule": "DOMAIN,safebrowsing.googleapis.com",
+        "action": "excluded_from_native_output",
+        "reason": "不把安全浏览服务当作普通跟踪器阻断"
+      },
+      {
+        "line": 78,
+        "rule": "DOMAIN,safebrowsing.googleapis-cn.com",
+        "action": "excluded_from_native_output",
+        "reason": "不把安全浏览服务当作普通跟踪器阻断"
+      },
+      {
+        "line": 108,
+        "rule": "DOMAIN,safebrowsing.urlsec.qq.com",
+        "action": "excluded_from_native_output",
+        "reason": "不把安全浏览服务当作普通跟踪器阻断"
+      }
+    ]
+  },
+  "OpenAI.list": {
+    "source_sha256": "6bfe11fef7ecddb1f5025ed03292738d774527ff9fcfe4606524d65bd934a2dc",
+    "native_rule_count": 46,
+    "findings": [
+      {
+        "line": 46,
+        "rule": "IP-ASN,20473,OpenAI",
+        "action": "excluded_from_native_output",
+        "reason": "整个云厂商 ASN 范围过宽，未验证其作为 AI 专属路由的必要性"
+      }
+    ]
+  },
+  "TikTok.list": {
+    "source_sha256": "21fd543b95c8d1c71609cd820c20863efc4035ae5882d1ae5734bd16c7885a4b",
+    "native_rule_count": 10,
+    "findings": []
+  },
+  "Google.list": {
+    "source_sha256": "3a8d279b59352a08768980f0c721575b8aa15c4d5beeba47e17a07aa649000cd",
+    "native_rule_count": 1,
+    "findings": [
+      {
+        "line": 4,
+        "rule": "GEOIP,GOOGLE",
+        "action": "excluded_from_native_output",
+        "reason": "非国家代码 GEOIP 分类不作为 QX 原生规则启用，域名规则仍保留"
+      }
+    ]
+  },
+  "Media.list": {
+    "source_sha256": "356657d8a5000e48501d47d9145c80de87920827823f5eb102f3cf8b9b283b84",
+    "native_rule_count": 237,
+    "findings": [
+      {
+        "line": 27,
+        "rule": "DOMAIN-SUFFIX,p-cdn.us",
+        "action": "deduplicated"
+      },
+      {
+        "line": 72,
+        "rule": "DOMAIN,dmqdd6hw24ucf.cloudfront.net",
+        "action": "deduplicated"
+      },
+      {
+        "line": 178,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 179,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 180,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 181,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 182,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 183,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 184,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 185,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 186,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 187,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 188,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 189,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 190,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 191,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 192,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 234,
+        "rule": "GEOIP,NETFLIX,no-resolve",
+        "action": "excluded_from_native_output",
+        "reason": "非国家代码 GEOIP 分类不作为 QX 原生规则启用，域名规则仍保留"
+      },
+      {
+        "line": 277,
+        "rule": "DOMAIN,edge.api.brightcove.com",
+        "action": "deduplicated"
+      },
+      {
+        "line": 290,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      }
+    ]
+  },
+  "CN.list": {
+    "source_sha256": "8a79fd534b92d7ac33e9290bd141b423822dc50525a525938486a340b6b5bcda",
+    "native_rule_count": 16,
+    "findings": [
+      {
+        "line": 15,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 16,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      }
+    ]
+  },
+  "Apple.list": {
+    "source_sha256": "8ecf4183ed7153f4d7f84f1f397005b4f16cfd9058ccdcce8762d3eb562a5e82",
+    "native_rule_count": 20,
+    "findings": []
+  },
+  "Telegram.list": {
+    "source_sha256": "192f6462431e85d9cab1f37d69daf077a454040ca6d796609566475b1562b6cb",
+    "native_rule_count": 29,
+    "findings": [
+      {
+        "line": 17,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 18,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 19,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 20,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 21,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 22,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 23,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 24,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 25,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 26,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 27,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 28,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 29,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 30,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      }
+    ]
+  },
+  "Proxy.list": {
+    "source_sha256": "ee7121140f288c9c0aee26d43c8d9756085e3c4a4c3c9ee6529f2bb3c948a04b",
+    "native_rule_count": 469,
+    "findings": [
+      {
+        "line": 322,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 323,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 324,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 325,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 402,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 403,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 404,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 405,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 406,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 407,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 408,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 409,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 410,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 411,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 412,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 413,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 414,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      },
+      {
+        "line": 415,
+        "action": "native_three_field_output",
+        "legacy_flags": [
+          "no-resolve"
+        ]
+      }
+    ]
+  }
+}

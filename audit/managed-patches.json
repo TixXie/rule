@@ -1,0 +1,30 @@
+[
+  {
+    "name": "tix-mmb-capture.js",
+    "path": "scripts/patches/6cd3ef7006cc8d9b/tix-mmb-capture.js",
+    "sha256": "6cd3ef7006cc8d9b8c1b658dfb8827bf4e96229d495f57a674d5a6cbb95dd154",
+    "bytes": 1390,
+    "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/6cd3ef7006cc8d9b/tix-mmb-capture.js"
+  },
+  {
+    "name": "tix-mock-38ddb4c372.js",
+    "path": "scripts/patches/7ff9e3b135a0d39a/tix-mock-38ddb4c372.js",
+    "sha256": "7ff9e3b135a0d39a59f4ff29c93288e9d2975fa89fd17da8cb01310be3bfa0fb",
+    "bytes": 941,
+    "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/7ff9e3b135a0d39a/tix-mock-38ddb4c372.js"
+  },
+  {
+    "name": "tix-mock-4db3272649.js",
+    "path": "scripts/patches/63ba0dbe40d89168/tix-mock-4db3272649.js",
+    "sha256": "63ba0dbe40d89168ebd40203406e37c667095311f4a52ad63aae650ebc5c6f88",
+    "bytes": 473,
+    "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/63ba0dbe40d89168/tix-mock-4db3272649.js"
+  },
+  {
+    "name": "tix-youtube-request-path.js",
+    "path": "scripts/patches/2d56b723326cb08c/tix-youtube-request-path.js",
+    "sha256": "2d56b723326cb08c60b71abd3887bff3d7964866b50734a2ad070922128b06a5",
+    "bytes": 433,
+    "managed_url": "https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/patches/2d56b723326cb08c/tix-youtube-request-path.js"
+  }
+]

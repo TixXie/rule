@@ -1,0 +1,20 @@
+# QX 原生三字段规则；由 tools/compile_rules.py 从仓库源列表生成。
+# 源列表的作者和来源注释保留在仓库根目录；本文件不是第三方脚本。
+# Source: CN.list
+# Policy: 国内影音
+host, api.biliapi.com, 国内影音
+host, api.biliapi.net, 国内影音
+host, api.bilibili.com, 国内影音
+host, app.biliapi.com, 国内影音
+host, app.biliapi.net, 国内影音
+host, app.bilibili.com, 国内影音
+host, grpc.biliapi.net, 国内影音
+host, m.bilibili.com, 国内影音
+host, upos-hz-mirrorakam.akamaized.net, 国内影音
+host, www.bilibili.com, 国内影音
+host-keyword, cn-hk-eq-bcache-, 国内影音
+host, cache.video.iqiyi.com, 国内影音
+ip-cidr, 116.211.202.206/32, 国内影音
+ip-cidr, 116.211.202.216/32, 国内影音
+host-suffix, api.mgtv.com, 国内影音
+host, mobileso.bz.mgtv.com, 国内影音

@@ -1,2 +1,14 @@
 .DS_Store
 配置.txt
+__pycache__/
+private/
+exports/
+quantumult_*.conf
+*.private.conf
+*.p12
+*.pfx
+优化配置.conf
+原始配置备份.conf
+QX优化私有包.zip
+QX*私有包.zip
+远程资源配置.conf

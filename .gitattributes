@@ -1,0 +1,2 @@
+# Keep reviewed upstream snapshots byte-for-byte, including their original whitespace.
+vendor/** -whitespace

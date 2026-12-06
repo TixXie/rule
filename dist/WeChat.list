@@ -1,0 +1,22 @@
+# QX 原生三字段规则；由 tools/compile_rules.py 从仓库源列表生成。
+# 源列表的作者和来源注释保留在仓库根目录；本文件不是第三方脚本。
+# Source: WeChat.list
+# Policy: direct
+host-suffix, wechat.com, direct
+ip-cidr, 43.156.222.113/32, direct
+ip-cidr, 43.156.222.152/32, direct
+ip-cidr, 43.156.222.176/32, direct
+ip-cidr, 43.156.222.205/32, direct
+ip-cidr, 43.156.223.202/32, direct
+ip-cidr, 43.156.255.184/32, direct
+ip-cidr, 101.32.104.4/32, direct
+ip-cidr, 101.32.104.41/32, direct
+ip-cidr, 101.32.104.56/32, direct
+ip-cidr, 101.32.104.104/32, direct
+ip-cidr, 101.32.118.25/32, direct
+ip-cidr, 101.32.133.16/32, direct
+ip-cidr, 101.32.133.53/32, direct
+ip-cidr, 101.32.133.209/32, direct
+ip-cidr, 129.226.3.47/32, direct
+ip-cidr, 129.226.107.59/32, direct
+ip-cidr, 129.226.107.244/32, direct
