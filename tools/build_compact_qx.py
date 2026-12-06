@@ -64,7 +64,7 @@ def usage(airport_mode):
 - Final或业务组：手动选择“自动选择”“自建手选”或“机场自动”等来源。
 - “机场自动”内部：{mode}。只匹配原3个启用机场订阅，过滤流量/到期等提示节点。
 - “机场美国自动”同样自动检测，但只匹配美国机场节点；保留此组，避免把美国机场自动混入自建美国主备池。
-- OpenAI默认仍手选具体美国自建节点。需要机场时，手动把OpenAI切到“机场美国自动”；这时才使用其内部自动选择，出口可能随故障切换。
+- OpenAI默认仍手选具体美国自建节点。需要机场时，手动把OpenAI切到“机场美国自动”；这时才使用其内部自动选择，出口可能随测速或可用性变化而切换。
 - 流媒体和其他国外流媒体合并为“流媒体”。首页组数由16减为11。
 
 ## 不常修改的四项
@@ -87,6 +87,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--source', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--airport-mode', choices=['available','url-latency-benchmark'], default='available')
+    parser.add_argument('--airport-mode', choices=['available','url-latency-benchmark'], default='url-latency-benchmark')
     args = parser.parse_args()
     build_compact(args.source,args.output,Path(__file__).resolve().parents[1],args.airport_mode)

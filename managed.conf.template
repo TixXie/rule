@@ -16,8 +16,8 @@ available=自动选择, @@SELF_NODES@@
 available=美国节点, @@US_AUTO_NODES@@
 static=自建手选, @@SELF_NODES@@
 static=OpenAI, @@US_MANUAL_NODES@@, 机场美国自动, reject
-available=机场自动, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@METADATA_REGEX@@
-available=机场美国自动, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@US_REGEX@@
+url-latency-benchmark=机场自动, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@METADATA_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
+url-latency-benchmark=机场美国自动, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@US_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
 static=Final, 自动选择, 自建手选, 机场自动, reject
 static=流媒体, 自动选择, 美国节点, 机场自动
 static=社交媒体, 自动选择, 美国节点, 机场自动

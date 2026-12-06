@@ -21,7 +21,7 @@ def map_filter(line):
     return ', '.join(parts)
 
 
-def compact_policies(lines, airport_mode='available'):
+def compact_policies(lines, airport_mode='url-latency-benchmark'):
     if airport_mode not in {'available', 'url-latency-benchmark'}:
         raise ValueError('Unsupported airport selection mode')
     result = []
