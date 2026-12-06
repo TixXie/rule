@@ -42,8 +42,8 @@ host-suffix, app-analytics-services.com, 美国节点
 host-suffix, www.gstatic.com, 美国节点
 host, cdn.usefathom.com, 美国节点
 host-suffix, psu.edu, 美国节点
-host, ems.youku.com, 广告拦截
-host-suffix, h-adashx.ut.taobao.com, 广告拦截
+host, ems.youku.com, reject
+host-suffix, h-adashx.ut.taobao.com, reject
 host-keyword, mitce.com, 自动选择
 host-keyword, mojie, 自动选择
 host-suffix, telephony.goog, 美国节点
@@ -52,7 +52,7 @@ host-suffix, bai.gay, 自动选择
 host-suffix, lndy.xyz, 自动选择
 host-suffix, jable.tv, 自动选择
 host, aosulife.com, 自动选择
-host-keyword, pangolin-sdk-toutiao, 广告拦截
+host-keyword, pangolin-sdk-toutiao, reject
 host, pay.wechat.com, direct
 host-suffix, dw.com, 自动选择
 host-keyword, ixdzs, 自动选择

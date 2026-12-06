@@ -5,10 +5,10 @@ import json
 from pathlib import Path
 
 POLICIES = {
-    'WeChat.list': 'direct', 'iOSUpdate.list': 'iOS更新', 'Direct.list': 'direct', 'Advertising.list': '广告拦截',
+    'WeChat.list': 'direct', 'iOSUpdate.list': 'reject', 'Direct.list': 'direct', 'Advertising.list': 'reject',
     'Tracking.list': 'reject', 'OpenAI.list': 'OpenAI', 'TikTok.list': 'TikTok',
-    'Google.list': '自动选择', 'Media.list': '流媒体', 'CN.list': '国内影音',
-    'Apple.list': '苹果服务', 'Telegram.list': '社交媒体',
+    'Google.list': '自动选择', 'Media.list': '流媒体', 'CN.list': 'direct',
+    'Apple.list': 'direct', 'Telegram.list': '社交媒体',
     'Proxy.list': '自动选择',
 }
 TYPES = {'DOMAIN': 'host', 'DOMAIN-SUFFIX': 'host-suffix', 'DOMAIN-KEYWORD': 'host-keyword',
