@@ -6,6 +6,7 @@ import shutil
 from build_qx import parse_sections, live
 from build_feature_qx import render
 from compact_policy import compact_policies, map_filter, FIXED_POLICIES
+from ios_update_resource import split_update_resource, attach_update_resource
 
 
 def rewrite_public_filters(repo):
@@ -32,6 +33,8 @@ def build_compact(source, output, repo, airport_mode):
     sections['policy'] = compact_policies(sections['policy'], airport_mode)
     sections['filter_local'] = [map_filter(line) for line in sections['filter_local']]
     public = rewrite_public_filters(repo)
+    update_resource = split_update_resource(repo)
+    sections['filter_remote'] = attach_update_resource(sections['filter_remote'])
     output.mkdir(mode=0o700, parents=True)
     for name in ['原始配置备份.conf','证书检查.json','资源版本清单.json','个人域名保留.json']:
         if (source/name).exists():
@@ -44,6 +47,7 @@ def build_compact(source, output, repo, airport_mode):
                 'AI_default_remains_manual_self_hosted_US':True, 'AI_airport_fallback_automatic_after_manual_selection':True,
                 'fixed_rule_actions':FIXED_POLICIES, 'foreign_media_merged_into':'流媒体',
                 'fixed_actions_match_source_configuration_defaults':True,
+                'independently_toggleable_iOS_update_resource':update_resource,
                 'policy_groups':len(live(sections['policy'])), 'public_filters':public, 'QX_UI_tested':False}
     (output/'分组调整说明.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n')
     (output/'使用说明.md').write_text(usage(airport_mode))
@@ -71,11 +75,17 @@ def usage(airport_mode):
 
 保留所有规则，直接固定为：国内影音→direct、苹果服务→direct、广告拦截→reject、iOS更新→reject。移除对应四个自定义组及其规则引用，避免首页重新生成它们。不是加入未经确认的hidden参数，也没有删除这些域名规则。
 
-这四项以后不在首页点选；需要修改时应编辑相应规则资源或重新生成主配置。iOS更新继续按原配置阻断，需要更新系统时须先把对应规则改为direct。重写去广告也仍按原启用状态工作，并非只由分流reject控制。
+前三项以后不在首页点选；需要修改动作时应编辑相应规则资源。iOS更新拦截改为独立远程资源，默认启用，不添加首页策略组：要更新系统时，在分流资源列表取消勾选“iOS更新拦截”，更新后再勾回；无需修改规则内容或停用QX。重写去广告仍按原启用状态工作，并非只由分流reject控制。
+
+## 独立的iOS更新规则
+
+新版三个远程分流顺序为：iOSUpdate.list（更新拦截，可停用）→CustomRoutes.list→ManagedCore.list。ManagedCore不包含独立更新资源中的4条拦截；旧Managed.list保留原逻辑，避免旧配置被动改变。不能只往旧主配置加iOSUpdate链接，否则旧总规则仍会拦截，需要导入新版主配置或同步替换总规则地址。
+
+取消勾选并保存后，稍等再重新检查系统更新；QX可能短暂保留此前的DNS拒绝结果。这里解除的是本配置的更新域名拦截，不处理设备上其他管理配置造成的限制。
 
 ## 导入后
 
-更新两个远程分流和一个远程重写资源。新主配置与新远程分流需要一起更新，旧缓存可能仍带有已移除的组名。测速URL继续使用已可导入的HTTP格式，节点/订阅/证书/DNS不变，无新增任务脚本。
+独立导入新版主配置，确认三个远程分流与一个重写资源下载成功。以后仅需勾选/取消勾选“iOS更新拦截”。测速URL继续使用已可导入的HTTP格式，节点/订阅/证书/DNS不变，无新增任务脚本。
 
 按用户要求仅做静态比对，没有启动或操作QX；首页显示与实际检测效果未作UI验收。旧版配置保留，但四项远程规则已固定为原默认动作，旧组的开关不再控制这些规则。
 

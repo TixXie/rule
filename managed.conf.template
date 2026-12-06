@@ -31,8 +31,9 @@ static=TikTok, 美国节点, 机场美国自动
 @@PRIVATE_NODES@@
 
 [filter_remote]
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/iOSUpdate.list, tag=iOS更新拦截, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/CustomRoutes.list, tag=TixXie补充分流, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/Managed.list, tag=TixXie统一分流, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/ManagedCore.list, tag=TixXie统一分流, update-interval=86400, opt-parser=false, enabled=true
 
 [filter_local]
 @@PRIVATE_EXCEPTIONS@@
