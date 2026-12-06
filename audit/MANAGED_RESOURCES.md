@@ -41,6 +41,10 @@
 
 ## 校验与更新
 
+导入兼容修正：用户报告HTTPS测速URL在第5行被客户端判为malformed，当前默认改用官方示例采用的HTTP形式：`server_check_url=http://www.gstatic.com/generate_204`。生成器同时检查测速地址内部空白、URL格式及该客户端的HTTP兼容约束；这不是QX原生解析器，不代表所有版本的HTTPS支持结论或设备导入验收。资源下载地址仍按其原协议保留。
+
+`[policy]`中的`static=Final,...`是策略组定义，行位置不决定分流优先级；真正的未匹配流量兜底是`[filter_local]`末尾的`final, Final`。无需通过移动Final组来修复第5行测速URL错误。
+
 ```bash
 python3 tools/check_managed_resources.py
 python3 tools/check_managed_resources.py --remote --report /私有或临时目录/发布验证.json

@@ -10,6 +10,7 @@ import zipfile
 from build_qx import build, parse_sections, live, setting
 from restore_rewrites import new_context, collect_module, TIKTOK
 from compile_rules import SAFE_BROWSING
+from profile_checks import prepare_profile
 
 
 def restore_filters(lines, sections):
@@ -68,7 +69,8 @@ def restore_hosts(original, module_hosts):
 
 
 def render(sections):
-    return '# QX 功能保留版：IX优先、自建直连自动，机场与AI手动；固定已审脚本入口。\n' + ''.join('\n['+name+']\n'+'\n'.join(lines).strip('\n')+'\n' for name, lines in sections.items())
+    text = '# QX 功能保留版：IX优先、自建直连自动，机场与AI手动；固定已审脚本入口。\n' + ''.join('\n['+name+']\n'+'\n'.join(lines).strip('\n')+'\n' for name, lines in sections.items())
+    return prepare_profile(text)
 
 
 def feature_build(source, source_root, output):

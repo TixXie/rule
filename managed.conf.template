@@ -4,7 +4,7 @@
 
 [general]
 resource_parser_url=https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js
-server_check_url=https://www.gstatic.com/generate_204
+server_check_url=http://www.gstatic.com/generate_204
 server_check_timeout=5000
 
 [dns]

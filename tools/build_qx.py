@@ -7,6 +7,7 @@ import shutil
 import urllib.parse
 import zipfile
 from compile_rules import compile_all, POLICIES
+from profile_checks import prepare_profile
 
 
 def parse_sections(text):
@@ -185,6 +186,7 @@ def build(source, output, rules_source='local'):
     rendered = '# TixXie 私有 QX 配置：IX 优先，直连自动备用，机场与 AI 手动；第三方重写默认关闭。\n'
     for name, lines in sections.items():
         rendered += '\n[' + name + ']\n' + '\n'.join(lines).strip('\n') + '\n'
+    rendered = prepare_profile(rendered)
     parsed = parse_sections(rendered)
     groups = {line.split('=', 1)[1].split(',')[0].strip() for line in policies}
     targets = groups | set(names) | {'direct', 'proxy', 'reject'}
