@@ -10,6 +10,7 @@ import zipfile
 from build_qx import live, parse_sections
 from build_feature_qx import render
 from manage_resources import BASE
+from compile_rules import compile_all
 
 
 def replace_script(line, mapping):
@@ -39,6 +40,7 @@ def build_managed(source, output, repo):
         mapping[script.name] = BASE+path.as_posix()
         own.append({'name': script.name, 'path': path.as_posix(), 'sha256': sha, 'bytes': len(data), 'managed_url': mapping[script.name]})
     sections = {key: list(lines) for key, lines in original.items()}
+    sections['filter_local'] = refresh_classified_rules(repo, sections['filter_local'])
     sections['rewrite_local'] = [replace_script(line, mapping) for line in sections['rewrite_local']]
     own_resources = [line for line in live(original['filter_remote']) if line.startswith(BASE)]
     assert len(own_resources) == 13 and all('enabled=false' in line for line in own_resources)
@@ -65,6 +67,29 @@ def build_managed(source, output, repo):
         path.chmod(0o700 if path.is_dir() else 0o600)
     print(json.dumps({'mirrored_scripts': evidence['mirrored_upstream_scripts'], 'own_patches': len(own),
                       'upstream_exceptions': evidence['upstream_exceptions'], 'routing_rule_lines': len(live(public_rules.splitlines()))}))
+
+
+def refresh_classified_rules(repo, lines):
+    bundles, _ = compile_all(repo)
+    result = []
+    index = 0
+    seen = set()
+    prefix = '# 仓库原生规则：'
+    while index < len(lines):
+        line = lines[index]
+        result.append(line)
+        index += 1
+        if line.startswith(prefix):
+            filename = line[len(prefix):]
+            if filename not in bundles or filename in seen:
+                raise ValueError('Unexpected classified rule marker')
+            seen.add(filename)
+            result += live(bundles[filename].splitlines())
+            while index < len(lines) and not lines[index].startswith('#') and not lines[index].startswith('geoip, cn, direct'):
+                index += 1
+    if seen != set(bundles):
+        raise ValueError('Incomplete classified routing input')
+    return result
 
 
 def routing_variant(repo, sections):
