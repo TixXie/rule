@@ -20,11 +20,16 @@ def replace_section(text, name, lines):
     return result
 
 
-def build(source, output):
+def build(source, output, original_backup):
     repo = Path(__file__).resolve().parents[1]
     if output.resolve().is_relative_to(repo) or source.resolve() == output.resolve():
         raise ValueError('Use a separate private directory outside Git')
     original = (source/'主配置.conf').read_text()
+    original_bytes = original_backup.read_bytes()
+    if original_bytes == (source/'主配置.conf').read_bytes():
+        raise ValueError('The original backup must be the initial unorganized profile, not the preceding delivery')
+    if not {'policy', 'server_local', 'server_remote', 'mitm'} <= parse_sections(original_bytes.decode()).keys():
+        raise ValueError('The original backup is not a complete QX profile')
     before = parse_sections(original)
     text = replace_section(original, 'policy', prioritize_a1(before['policy']))
     text = replace_section(text, 'filter_remote', attach_resource(before['filter_remote']))
@@ -45,10 +50,15 @@ def build(source, output):
         new_members = [v.strip() for v in new.split('=', 1)[1].split(',')[1:]]
         assert sorted(old_members) == sorted(new_members)
         assert max(i for i, v in enumerate(new_members) if 'A1' in v) < min(i for i, v in enumerate(new_members) if 'E2' in v)
+        novix = [v for v in old_members if 'novixlink' in v.lower() or v == 'VPS-US-Reality']
+        assert novix and new_members[-len(novix):] == novix
     assert after['filter_local'] == [line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT]
     assert [line for line in live(after['filter_remote']) if not line.startswith(URL)] == live(before['filter_remote'])
     checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'all_A1_before_E2_in_requested_groups': True, 'other_nine_policies_unchanged': True, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
     checks['domain_route_checks'] = check_routes(repo)
+    checks['original_backup_path'] = str(original_backup.resolve())
+    checks['original_backup_sha256'] = hashlib.sha256(original_bytes).hexdigest()
+    checks['NovixLink_IX_and_direct_last_in_requested_groups'] = True
     output.mkdir(parents=True, exist_ok=True, mode=0o700)
     output.chmod(0o700)
     def write(name, body):
@@ -58,7 +68,11 @@ def build(source, output):
         (output/name).chmod(0o600)
     write('.gitignore', '*\n')
     write('主配置.conf', text)
-    write('原配置备份.conf', original)
+    fd = os.open(output/'原配置备份.conf', os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, 'wb') as handle:
+        handle.write(original_bytes)
+    (output/'原配置备份.conf').chmod(0o600)
+    write('上版整理配置备份.conf', original)
     write('静态验证.json', json.dumps(checks, ensure_ascii=False, indent=2)+'\n')
     write('使用说明.md', f'''# Google 非 AI 独立分流与 A1 优先版
 
@@ -66,12 +80,15 @@ def build(source, output):
 
 - Google 搜索、YouTube、Gmail、地图、Drive 等常用域名使用原有「美国节点」组；不增加首页分组。
 - 「自动选择」「美国节点」中全部 E2 放到全部 A1 后面，包括直连 A1 在 IX E2 前。同类候选保留原顺序；其余 9 个组不变。
+- 美国 NovixLink 的 IX 与直连（VPS-US-Reality）入口在上述两个组中都放到末尾；OpenAI 等其他组保持原值。
 - Google AI 核心域名继续使用 OpenAI（Gemini、AI Studio、NotebookLM、Vertex、Code Assist、Antigravity 等）；原广告拒绝和安全浏览例外保留。
 - 在分流资源列表单独启用/停用「Google非AI（美国）」，与 iOS 更新资源独立。不要设置资源强制策略，否则会覆盖 AI 与广告例外。
 - 四个资源顺序：iOS 更新 → Google 非 AI → 补充分流 → 统一分流。若使用分流匹配优化，资源也包含原有 Google 精确域名例外的对应覆盖规则。
 - 原 accounts.youtube.com 本地规则移入补充分流；停用 Google 资源后恢复原「自动选择」。搜索恢复常规自动选择，YouTube 恢复流媒体策略。其他规则保持原有行为。
 
 独立规则链接：{URL}
+
+「原配置备份.conf」为最初未整理的原始配置，按原文件字节保存；「上版整理配置备份.conf」为本工具修改前的整理版。日常使用「主配置.conf」。原始备份保留当时节点地址及规则，只作历史备份，不保证当前可用。
 
 这是域名分流：Google AI 与普通产品共享的登录、静态文件域名随普通服务处理；同一个搜索域名内的 AI 内容无法按域名区分。未新增 MITM 或 URL 解密。
 
@@ -82,7 +99,7 @@ def build(source, output):
     archive = output/'QX_Google非AI_A1优先_私有配置包.zip'
     temporary = archive.with_suffix('.zip.new')
     with zipfile.ZipFile(temporary, 'w', zipfile.ZIP_DEFLATED) as target:
-        for name in ['主配置.conf', '使用说明.md', '静态验证.json', '原配置备份.conf']:
+        for name in ['主配置.conf', '使用说明.md', '静态验证.json', '原配置备份.conf', '上版整理配置备份.conf']:
             target.write(output/name, name)
         old_archive = source/'QX_E2扩容_私有配置包.zip'
         if old_archive.exists():
@@ -95,6 +112,7 @@ def build(source, output):
     with zipfile.ZipFile(archive) as check:
         assert check.testzip() is None
         assert check.read('主配置.conf') == text.encode()
+        assert check.read('原配置备份.conf') == original_bytes
     print(json.dumps({'output': str(output), 'policy_groups': len(new_policies), 'local_node_entries': checks['local_node_entries'], 'static_checks_passed': True}, ensure_ascii=False))
 
 
@@ -102,5 +120,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--source', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--original-backup', type=Path, required=True, help='Initial unorganized QX profile, never the preceding generated delivery')
     args = parser.parse_args()
-    build(args.source, args.output)
+    build(args.source, args.output, args.original_backup)

@@ -86,7 +86,9 @@ def prioritize_a1(lines):
             parts = [part.strip() for part in body.split(',')]
             if parts[0] in {'自动选择', '美国节点'}:
                 candidates = parts[1:]
-                ordered = [v for v in candidates if 'e2' not in v.lower()]+[v for v in candidates if 'e2' in v.lower()]
+                novix = [v for v in candidates if 'novixlink' in v.lower() or v == 'VPS-US-Reality']
+                regular = [v for v in candidates if v not in novix]
+                ordered = [v for v in regular if 'e2' not in v.lower()]+[v for v in regular if 'e2' in v.lower()]+novix
                 line = kind+'='+', '.join([parts[0]]+ordered)
         result.append(line)
     return result

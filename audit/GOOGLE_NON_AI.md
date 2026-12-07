@@ -12,13 +12,13 @@ Gemini、AI Studio、NotebookLM、Vertex、Code Assist、Antigravity 等核心�
 
 这是域名级分流。共享登录、静态资源随普通服务处理；搜索域名内置 AI 无法仅靠域名与普通搜索区分。未新增 MITM。
 
-私有包在现有 E2 扩容包上仅调整两个策略组、远程入口和上述 YouTube 本地例外。全部 E2 排在全部 A1 后；同类保留原顺序，其余组、节点、订阅、DNS 和证书保持一致。
+私有包在现有 E2 扩容包上仅调整两个策略组、远程入口和上述 YouTube 本地例外。全部 E2 排在全部 A1 后，美国 NovixLink 的 IX 和直连（VPS-US-Reality）入口放到这两个组的末尾；同类保留原顺序，其余组、节点、订阅、DNS 和证书保持一致。包内原配置备份为最初未整理版本，上版整理配置另存备份，二者明确区分。
 
 ```sh
 python3 tools/google_non_ai_resource.py
 python3 tools/check_google_routes.py
 python3 tools/check_managed_resources.py
-python3 tools/build_google_non_ai_qx.py --source /私有目录/上一版 --output /私有目录/新版
+python3 tools/build_google_non_ai_qx.py --source /私有目录/上一版 --output /私有目录/新版 --original-backup /私有目录/最初未整理.conf
 ```
 
 路由检查覆盖启用/停用、顺序/类型优先/后缀具体程度三种静态模型；不等于 QX 原生导入和设备业务验收。私有输出、配置和证书不能加入 Git。
