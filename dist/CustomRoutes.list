@@ -77,3 +77,5 @@ host-suffix, ptwxz.com, 自动选择
 host-suffix, microsoftonline.com, direct
 host-suffix, outlook.com, direct
 host-suffix, hotmail.com, direct
+# 保留旧本地 YouTube 登录例外；GoogleNonAI 停用时恢复原策略。
+host-suffix, accounts.youtube.com, 自动选择

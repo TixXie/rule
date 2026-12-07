@@ -1,3 +1,53 @@
+# Google AI 核心域名固定走 OpenAI，不随 Google 非 AI 资源停用。
+host-suffix, gemini.google.com, OpenAI
+host-suffix, bard.google.com, OpenAI
+host-suffix, aistudio.google.com, OpenAI
+host-suffix, makersuite.google.com, OpenAI
+host-suffix, ai.google.dev, OpenAI
+host-suffix, generativelanguage.googleapis.com, OpenAI
+host-suffix, notebooklm.google.com, OpenAI
+host-suffix, notebooklm.google, OpenAI
+host-suffix, notebook.google, OpenAI
+host-suffix, notebooklm-pa.googleapis.com, OpenAI
+host-suffix, notebooklm.googleapis.com, OpenAI
+host-suffix, aiplatform.googleapis.com, OpenAI
+host-suffix, global-aiplatform.googleapis.com, OpenAI
+host-suffix, cloudaicompanion.googleapis.com, OpenAI
+host-suffix, cloudcode-pa.googleapis.com, OpenAI
+host-suffix, antigravity.google, OpenAI
+host-suffix, antigravity.google.com, OpenAI
+host-suffix, labs.google, OpenAI
+host-suffix, deepmind.google, OpenAI
+host-suffix, ai.google, OpenAI
+host-suffix, asia-east1-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-east2-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-northeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-northeast3-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-south1-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-southeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, australia-southeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-central2-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-north1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-southwest1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west2-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west3-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west4-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west6-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west8-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west9-aiplatform.googleapis.com, OpenAI
+host-suffix, me-central1-aiplatform.googleapis.com, OpenAI
+host-suffix, me-central2-aiplatform.googleapis.com, OpenAI
+host-suffix, me-west1-aiplatform.googleapis.com, OpenAI
+host-suffix, northamerica-northeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, southamerica-east1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-central1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-east1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-east4-aiplatform.googleapis.com, OpenAI
+host-suffix, us-east5-aiplatform.googleapis.com, OpenAI
+host-suffix, us-south1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-west1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-west4-aiplatform.googleapis.com, OpenAI
 # 日常统一分流；iOS更新拦截单独订阅iOSUpdate.list，可独立停用。
 # TixXie统一分流；常规分类列表（iOS更新已拆出）及增强广告分流按功能版原顺序合并。
 # 仓库原生规则：WeChat.list
@@ -3531,9 +3581,6 @@ host-suffix, poe.com, OpenAI
 host-suffix, poecdn.net, OpenAI
 host-suffix, githubcopilot.com, OpenAI
 host-suffix, copilot.microsoft.com, OpenAI
-host-suffix, aistudio.google.com, OpenAI
-host-suffix, ai.google.dev, OpenAI
-host-suffix, generativelanguage.googleapis.com, OpenAI
 # 仓库原生规则：TikTok.list
 host-suffix, byteoversea.com, TikTok
 host-suffix, ibytedtos.com, TikTok

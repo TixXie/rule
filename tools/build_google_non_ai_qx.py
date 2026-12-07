@@ -1,0 +1,106 @@
+"""Apply Google routing and A1 ordering to a private profile outside Git."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import zipfile
+from build_qx import parse_sections, live
+from google_non_ai_resource import attach_resource, prioritize_a1, LOCAL_ACCOUNT, URL
+from profile_checks import check_server_check_urls
+from check_google_routes import check as check_routes
+
+
+def replace_section(text, name, lines):
+    pattern = r'(\['+re.escape(name)+r'\]\n)(.*?)(?=^\[|\Z)'
+    result, count = re.subn(pattern, lambda m: m[1]+'\n'.join(lines)+'\n', text, flags=re.M | re.S)
+    if count != 1:
+        raise ValueError('Missing or duplicate section: '+name)
+    return result
+
+
+def build(source, output):
+    repo = Path(__file__).resolve().parents[1]
+    if output.resolve().is_relative_to(repo) or source.resolve() == output.resolve():
+        raise ValueError('Use a separate private directory outside Git')
+    original = (source/'主配置.conf').read_text()
+    before = parse_sections(original)
+    text = replace_section(original, 'policy', prioritize_a1(before['policy']))
+    text = replace_section(text, 'filter_remote', attach_resource(before['filter_remote']))
+    text = replace_section(text, 'filter_local', [line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT])
+    after = parse_sections(text)
+    untouched = [name for name in before if name not in {'policy', 'filter_remote', 'filter_local'}]
+    assert all(before[name] == after[name] for name in untouched)
+    assert before['server_local'] == after['server_local']
+    old_policies = {line.split('=', 1)[1].split(',', 1)[0].strip(): line for line in live(before['policy'])}
+    new_policies = {line.split('=', 1)[1].split(',', 1)[0].strip(): line for line in live(after['policy'])}
+    assert old_policies.keys() == new_policies.keys()
+    for name, old in old_policies.items():
+        new = new_policies[name]
+        if name not in {'自动选择', '美国节点'}:
+            assert old == new
+            continue
+        old_members = [v.strip() for v in old.split('=', 1)[1].split(',')[1:]]
+        new_members = [v.strip() for v in new.split('=', 1)[1].split(',')[1:]]
+        assert sorted(old_members) == sorted(new_members)
+        assert max(i for i, v in enumerate(new_members) if 'A1' in v) < min(i for i, v in enumerate(new_members) if 'E2' in v)
+    assert after['filter_local'] == [line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT]
+    assert [line for line in live(after['filter_remote']) if not line.startswith(URL)] == live(before['filter_remote'])
+    checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'all_A1_before_E2_in_requested_groups': True, 'other_nine_policies_unchanged': True, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
+    checks['domain_route_checks'] = check_routes(repo)
+    output.mkdir(parents=True, exist_ok=True, mode=0o700)
+    output.chmod(0o700)
+    def write(name, body):
+        fd = os.open(output/name, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, 'w') as handle:
+            handle.write(body)
+        (output/name).chmod(0o600)
+    write('.gitignore', '*\n')
+    write('主配置.conf', text)
+    write('原配置备份.conf', original)
+    write('静态验证.json', json.dumps(checks, ensure_ascii=False, indent=2)+'\n')
+    write('使用说明.md', f'''# Google 非 AI 独立分流与 A1 优先版
+
+导入「主配置.conf」，保持分流模式。完整包含私人节点、机场订阅和原有 MITM 证书，请勿公开。
+
+- Google 搜索、YouTube、Gmail、地图、Drive 等常用域名使用原有「美国节点」组；不增加首页分组。
+- 「自动选择」「美国节点」中全部 E2 放到全部 A1 后面，包括直连 A1 在 IX E2 前。同类候选保留原顺序；其余 9 个组不变。
+- Google AI 核心域名继续使用 OpenAI（Gemini、AI Studio、NotebookLM、Vertex、Code Assist、Antigravity 等）；原广告拒绝和安全浏览例外保留。
+- 在分流资源列表单独启用/停用「Google非AI（美国）」，与 iOS 更新资源独立。不要设置资源强制策略，否则会覆盖 AI 与广告例外。
+- 四个资源顺序：iOS 更新 → Google 非 AI → 补充分流 → 统一分流。若使用分流匹配优化，资源也包含原有 Google 精确域名例外的对应覆盖规则。
+- 原 accounts.youtube.com 本地规则移入补充分流；停用 Google 资源后恢复原「自动选择」。搜索恢复常规自动选择，YouTube 恢复流媒体策略。其他规则保持原有行为。
+
+独立规则链接：{URL}
+
+这是域名分流：Google AI 与普通产品共享的登录、静态文件域名随普通服务处理；同一个搜索域名内的 AI 内容无法按域名区分。未新增 MITM 或 URL 解密。
+
+节点、订阅、DNS、证书及机场测速设置均保留。已完成静态路由和内容比对，未操作手机 QX，实际导入与设备业务效果待设备验证。
+
+圣何塞第二台 E2 仍沿用旧 E2 上原抢购脚本与 TG 通知；完成接入后会按此规则再次生成本目录配置包，未提前加入占位节点。
+''')
+    archive = output/'QX_Google非AI_A1优先_私有配置包.zip'
+    temporary = archive.with_suffix('.zip.new')
+    with zipfile.ZipFile(temporary, 'w', zipfile.ZIP_DEFLATED) as target:
+        for name in ['主配置.conf', '使用说明.md', '静态验证.json', '原配置备份.conf']:
+            target.write(output/name, name)
+        old_archive = source/'QX_E2扩容_私有配置包.zip'
+        if old_archive.exists():
+            with zipfile.ZipFile(old_archive) as old:
+                for name in old.namelist():
+                    if name.startswith('新增节点资料/') and '..' not in Path(name).parts:
+                        target.writestr(name, old.read(name))
+    temporary.chmod(0o600)
+    temporary.replace(archive)
+    with zipfile.ZipFile(archive) as check:
+        assert check.testzip() is None
+        assert check.read('主配置.conf') == text.encode()
+    print(json.dumps({'output': str(output), 'policy_groups': len(new_policies), 'local_node_entries': checks['local_node_entries'], 'static_checks_passed': True}, ensure_ascii=False))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--source', type=Path, required=True)
+    parser.add_argument('--output', type=Path, required=True)
+    args = parser.parse_args()
+    build(args.source, args.output)

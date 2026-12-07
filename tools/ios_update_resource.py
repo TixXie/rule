@@ -2,6 +2,7 @@
 import re
 from compile_rules import compile_all
 from manage_resources import BASE
+from google_non_ai_resource import protect_core, build_resource
 
 
 def active(lines):
@@ -37,6 +38,8 @@ def split_update_resource(repo):
     text = '# 日常统一分流；iOS更新拦截单独订阅iOSUpdate.list，可独立停用。\n'+'\n'.join(core)+'\n'
     (repo/'dist/ManagedCore.list').write_text(text)
     (repo/'dist/iOSUpdate.list').write_text(update_text)
+    protect_core(repo)
+    build_resource(repo)
     return {'core_rules':len(active(core)), 'separate_update_rules':len(update_rows), 'removed_from_new_core':len(removed),
             'legacy_Managed_list_preserved':True, 'homepage_policy_group_added':False}
 
