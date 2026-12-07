@@ -1,8 +1,9 @@
 # TixXie QX 统一管理模板；不含私人节点认证、订阅地址或证书。
 # 私有主配置使用tools/build_remote_first_qx.py生成；此文件保留节点/证书等占位符。
-# 自动选择和美国节点将全部E2放在A1后；机场手动启用、内部自动检测，AI默认手选美国自建。
+# 非测速组和本地节点均为IX优先，IX内A1先于E2，直连在后；英文名称、中文注释。
 
 [general]
+geo_location_checker=http://ip-api.com/json/?lang=en, https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/geo-location-en.js
 resource_parser_url=https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js
 server_check_url=http://www.gstatic.com/generate_204
 server_check_timeout=5000
@@ -12,17 +13,17 @@ server=223.6.6.6
 server=119.29.29.29
 
 [policy]
-available=自动选择, @@SELF_NODES@@
-available=美国节点, @@US_AUTO_NODES@@
-static=自建手选, @@SELF_NODES@@
-static=OpenAI, @@US_MANUAL_NODES@@, 机场美国自动, reject
-url-latency-benchmark=机场自动, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@METADATA_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
-url-latency-benchmark=机场美国自动, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@US_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
-static=Final, 自动选择, 自建手选, 机场自动, reject
-static=流媒体, 自动选择, 美国节点, 机场自动
-static=社交媒体, 自动选择, 美国节点, 机场自动
-static=机场专线, 自动选择, 机场自动
-static=TikTok, 美国节点, 机场美国自动
+available=Auto Select, @@SELF_NODES@@
+available=US Nodes, @@US_AUTO_NODES@@
+static=Self Hosted, @@SELF_NODES@@
+static=OpenAI, @@US_MANUAL_NODES@@, Airport US Auto, reject
+url-latency-benchmark=Airport Auto, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@METADATA_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
+url-latency-benchmark=Airport US Auto, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@US_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
+static=Final, Auto Select, Self Hosted, Airport Auto, reject
+static=Streaming, Auto Select, US Nodes, Airport Auto
+static=Social Media, Auto Select, US Nodes, Airport Auto
+static=Airport Services, Auto Select, Airport Auto
+static=TikTok, US Nodes, Airport US Auto
 
 [server_remote]
 @@PRIVATE_SUBSCRIPTIONS@@
@@ -31,10 +32,10 @@ static=TikTok, 美国节点, 机场美国自动
 @@PRIVATE_NODES@@
 
 [filter_remote]
-https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/iOSUpdate.list, tag=iOS更新拦截, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/GoogleNonAI.list, tag=Google非AI（美国）, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/CustomRoutes.list, tag=TixXie补充分流, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/ManagedCore.list, tag=TixXie统一分流, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/en/iOSUpdate.list, tag=iOS Update Blocking, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/en/GoogleNonAI.list, tag=Google Non-AI (US), update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/en/CustomRoutes.list, tag=TixXie Custom Routes, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/en/ManagedCore.list, tag=TixXie Core Routes, update-interval=86400, opt-parser=false, enabled=true
 
 [filter_local]
 @@PRIVATE_EXCEPTIONS@@
@@ -42,7 +43,7 @@ geoip, cn, direct
 final, Final
 
 [rewrite_remote]
-https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/rewrite/Managed.snippet, tag=TixXie功能保留, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/rewrite/Managed.snippet, tag=TixXie Enhancements, update-interval=86400, opt-parser=false, enabled=true
 
 [rewrite_local]
 # 已使用上面的统一重写资源，不重复内嵌。

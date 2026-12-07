@@ -1,0 +1,297 @@
+# Google 非 AI 服务 → 美国节点；AI → OpenAI；保留原广告拦截和安全浏览例外。
+# 独立停用此资源可恢复常规分流；不要设置 force-policy（会覆盖 AI/拦截例外）。
+host-suffix, gemini.google.com, OpenAI
+host-suffix, bard.google.com, OpenAI
+host-suffix, aistudio.google.com, OpenAI
+host-suffix, makersuite.google.com, OpenAI
+host-suffix, ai.google.dev, OpenAI
+host-suffix, generativelanguage.googleapis.com, OpenAI
+host-suffix, notebooklm.google.com, OpenAI
+host-suffix, notebooklm.google, OpenAI
+host-suffix, notebook.google, OpenAI
+host-suffix, notebooklm-pa.googleapis.com, OpenAI
+host-suffix, notebooklm.googleapis.com, OpenAI
+host-suffix, aiplatform.googleapis.com, OpenAI
+host-suffix, global-aiplatform.googleapis.com, OpenAI
+host-suffix, cloudaicompanion.googleapis.com, OpenAI
+host-suffix, cloudcode-pa.googleapis.com, OpenAI
+host-suffix, antigravity.google, OpenAI
+host-suffix, antigravity.google.com, OpenAI
+host-suffix, labs.google, OpenAI
+host-suffix, deepmind.google, OpenAI
+host-suffix, ai.google, OpenAI
+host-suffix, asia-east1-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-east2-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-northeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-northeast3-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-south1-aiplatform.googleapis.com, OpenAI
+host-suffix, asia-southeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, australia-southeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-central2-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-north1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-southwest1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west1-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west2-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west3-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west4-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west6-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west8-aiplatform.googleapis.com, OpenAI
+host-suffix, europe-west9-aiplatform.googleapis.com, OpenAI
+host-suffix, me-central1-aiplatform.googleapis.com, OpenAI
+host-suffix, me-central2-aiplatform.googleapis.com, OpenAI
+host-suffix, me-west1-aiplatform.googleapis.com, OpenAI
+host-suffix, northamerica-northeast1-aiplatform.googleapis.com, OpenAI
+host-suffix, southamerica-east1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-central1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-east1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-east4-aiplatform.googleapis.com, OpenAI
+host-suffix, us-east5-aiplatform.googleapis.com, OpenAI
+host-suffix, us-south1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-west1-aiplatform.googleapis.com, OpenAI
+host-suffix, us-west4-aiplatform.googleapis.com, OpenAI
+host, aistudio.google.com, OpenAI
+host, generativelanguage.googleapis.com, OpenAI
+host-suffix, c.gle, US Nodes
+host-suffix, app-analytics-services.com, US Nodes
+host-suffix, www.gstatic.com, US Nodes
+host-suffix, accounts.youtube.com, US Nodes
+host-suffix, blog.google, US Nodes
+host, clientservices.googleapis.com, US Nodes
+host, update.googleapis.com, US Nodes
+host, dl.google.com, US Nodes
+host, dl.l.google.com, US Nodes
+host, redirector.gvt1.com, US Nodes
+host, mtalk.google.com, US Nodes
+host, alt1-mtalk.google.com, US Nodes
+host, alt2-mtalk.google.com, US Nodes
+host, alt3-mtalk.google.com, US Nodes
+host, alt4-mtalk.google.com, US Nodes
+host, alt5-mtalk.google.com, US Nodes
+host, alt6-mtalk.google.com, US Nodes
+host, alt7-mtalk.google.com, US Nodes
+host, alt8-mtalk.google.com, US Nodes
+host-suffix, pagead.google.com, reject
+host-suffix, pagead.l.google.com, reject
+host-suffix, pagead-tpc.l.google.com, reject
+host-suffix, mobileads.google.com, reject
+host-suffix, afd.l.google.com, reject
+host-suffix, csi.gstatic.com, reject
+host-suffix, fonts.gstatic.cn, reject
+host, ads.youtube.com, reject
+host, gemini.google.com, OpenAI
+host, lens.l.google.com, US Nodes
+host-suffix, googlevideo.com, US Nodes
+host-suffix, withyoutube.com, US Nodes
+host-suffix, youtu.be, US Nodes
+host-suffix, youtube.com, US Nodes
+host-suffix, youtubeeducation.com, US Nodes
+host-suffix, youtubegaming.com, US Nodes
+host-suffix, youtubekids.com, US Nodes
+host-suffix, youtube-nocookie.com, US Nodes
+host-suffix, yt.be, US Nodes
+host-suffix, ytimg.com, US Nodes
+host, youtubei.googleapis.com, US Nodes
+host, yt3.ggpht.com, US Nodes
+host-suffix, gvt0.com, US Nodes
+host-suffix, gvt1.com, US Nodes
+host-suffix, gvt3.com, US Nodes
+host, safebrowsing.googleapis-cn.com, direct
+host, safebrowsing.googleapis.com, direct
+host-suffix, google.com, US Nodes
+host-suffix, google.ad, US Nodes
+host-suffix, google.ae, US Nodes
+host-suffix, google.com.af, US Nodes
+host-suffix, google.com.ag, US Nodes
+host-suffix, google.al, US Nodes
+host-suffix, google.am, US Nodes
+host-suffix, google.co.ao, US Nodes
+host-suffix, google.com.ar, US Nodes
+host-suffix, google.as, US Nodes
+host-suffix, google.at, US Nodes
+host-suffix, google.com.au, US Nodes
+host-suffix, google.az, US Nodes
+host-suffix, google.ba, US Nodes
+host-suffix, google.com.bd, US Nodes
+host-suffix, google.be, US Nodes
+host-suffix, google.bf, US Nodes
+host-suffix, google.bg, US Nodes
+host-suffix, google.com.bh, US Nodes
+host-suffix, google.bi, US Nodes
+host-suffix, google.bj, US Nodes
+host-suffix, google.com.bn, US Nodes
+host-suffix, google.com.bo, US Nodes
+host-suffix, google.com.br, US Nodes
+host-suffix, google.bs, US Nodes
+host-suffix, google.bt, US Nodes
+host-suffix, google.co.bw, US Nodes
+host-suffix, google.by, US Nodes
+host-suffix, google.com.bz, US Nodes
+host-suffix, google.ca, US Nodes
+host-suffix, google.cd, US Nodes
+host-suffix, google.cf, US Nodes
+host-suffix, google.cg, US Nodes
+host-suffix, google.ch, US Nodes
+host-suffix, google.ci, US Nodes
+host-suffix, google.co.ck, US Nodes
+host-suffix, google.cl, US Nodes
+host-suffix, google.cm, US Nodes
+host-suffix, google.cn, US Nodes
+host-suffix, google.com.co, US Nodes
+host-suffix, google.co.cr, US Nodes
+host-suffix, google.com.cu, US Nodes
+host-suffix, google.cv, US Nodes
+host-suffix, google.com.cy, US Nodes
+host-suffix, google.cz, US Nodes
+host-suffix, google.de, US Nodes
+host-suffix, google.dj, US Nodes
+host-suffix, google.dk, US Nodes
+host-suffix, google.dm, US Nodes
+host-suffix, google.com.do, US Nodes
+host-suffix, google.dz, US Nodes
+host-suffix, google.com.ec, US Nodes
+host-suffix, google.ee, US Nodes
+host-suffix, google.com.eg, US Nodes
+host-suffix, google.es, US Nodes
+host-suffix, google.com.et, US Nodes
+host-suffix, google.fi, US Nodes
+host-suffix, google.com.fj, US Nodes
+host-suffix, google.fm, US Nodes
+host-suffix, google.fr, US Nodes
+host-suffix, google.ga, US Nodes
+host-suffix, google.ge, US Nodes
+host-suffix, google.gg, US Nodes
+host-suffix, google.com.gh, US Nodes
+host-suffix, google.com.gi, US Nodes
+host-suffix, google.gl, US Nodes
+host-suffix, google.gm, US Nodes
+host-suffix, google.gr, US Nodes
+host-suffix, google.com.gt, US Nodes
+host-suffix, google.gy, US Nodes
+host-suffix, google.com.hk, US Nodes
+host-suffix, google.hn, US Nodes
+host-suffix, google.hr, US Nodes
+host-suffix, google.ht, US Nodes
+host-suffix, google.hu, US Nodes
+host-suffix, google.co.id, US Nodes
+host-suffix, google.ie, US Nodes
+host-suffix, google.co.il, US Nodes
+host-suffix, google.im, US Nodes
+host-suffix, google.co.in, US Nodes
+host-suffix, google.iq, US Nodes
+host-suffix, google.is, US Nodes
+host-suffix, google.it, US Nodes
+host-suffix, google.je, US Nodes
+host-suffix, google.com.jm, US Nodes
+host-suffix, google.jo, US Nodes
+host-suffix, google.co.jp, US Nodes
+host-suffix, google.co.ke, US Nodes
+host-suffix, google.com.kh, US Nodes
+host-suffix, google.ki, US Nodes
+host-suffix, google.kg, US Nodes
+host-suffix, google.co.kr, US Nodes
+host-suffix, google.com.kw, US Nodes
+host-suffix, google.kz, US Nodes
+host-suffix, google.la, US Nodes
+host-suffix, google.com.lb, US Nodes
+host-suffix, google.li, US Nodes
+host-suffix, google.lk, US Nodes
+host-suffix, google.co.ls, US Nodes
+host-suffix, google.lt, US Nodes
+host-suffix, google.lu, US Nodes
+host-suffix, google.lv, US Nodes
+host-suffix, google.com.ly, US Nodes
+host-suffix, google.co.ma, US Nodes
+host-suffix, google.md, US Nodes
+host-suffix, google.me, US Nodes
+host-suffix, google.mg, US Nodes
+host-suffix, google.mk, US Nodes
+host-suffix, google.ml, US Nodes
+host-suffix, google.com.mm, US Nodes
+host-suffix, google.mn, US Nodes
+host-suffix, google.com.mt, US Nodes
+host-suffix, google.mu, US Nodes
+host-suffix, google.mv, US Nodes
+host-suffix, google.mw, US Nodes
+host-suffix, google.com.mx, US Nodes
+host-suffix, google.com.my, US Nodes
+host-suffix, google.co.mz, US Nodes
+host-suffix, google.com.na, US Nodes
+host-suffix, google.com.ng, US Nodes
+host-suffix, google.com.ni, US Nodes
+host-suffix, google.ne, US Nodes
+host-suffix, google.nl, US Nodes
+host-suffix, google.no, US Nodes
+host-suffix, google.com.np, US Nodes
+host-suffix, google.nr, US Nodes
+host-suffix, google.nu, US Nodes
+host-suffix, google.co.nz, US Nodes
+host-suffix, google.com.om, US Nodes
+host-suffix, google.com.pa, US Nodes
+host-suffix, google.com.pe, US Nodes
+host-suffix, google.com.pg, US Nodes
+host-suffix, google.com.ph, US Nodes
+host-suffix, google.com.pk, US Nodes
+host-suffix, google.pl, US Nodes
+host-suffix, google.pn, US Nodes
+host-suffix, google.com.pr, US Nodes
+host-suffix, google.ps, US Nodes
+host-suffix, google.pt, US Nodes
+host-suffix, google.com.py, US Nodes
+host-suffix, google.com.qa, US Nodes
+host-suffix, google.ro, US Nodes
+host-suffix, google.ru, US Nodes
+host-suffix, google.rw, US Nodes
+host-suffix, google.com.sa, US Nodes
+host-suffix, google.com.sb, US Nodes
+host-suffix, google.sc, US Nodes
+host-suffix, google.se, US Nodes
+host-suffix, google.com.sg, US Nodes
+host-suffix, google.sh, US Nodes
+host-suffix, google.si, US Nodes
+host-suffix, google.sk, US Nodes
+host-suffix, google.com.sl, US Nodes
+host-suffix, google.sn, US Nodes
+host-suffix, google.so, US Nodes
+host-suffix, google.sm, US Nodes
+host-suffix, google.sr, US Nodes
+host-suffix, google.st, US Nodes
+host-suffix, google.com.sv, US Nodes
+host-suffix, google.td, US Nodes
+host-suffix, google.tg, US Nodes
+host-suffix, google.co.th, US Nodes
+host-suffix, google.com.tj, US Nodes
+host-suffix, google.tl, US Nodes
+host-suffix, google.tm, US Nodes
+host-suffix, google.tn, US Nodes
+host-suffix, google.to, US Nodes
+host-suffix, google.com.tr, US Nodes
+host-suffix, google.tt, US Nodes
+host-suffix, google.com.tw, US Nodes
+host-suffix, google.co.tz, US Nodes
+host-suffix, google.com.ua, US Nodes
+host-suffix, google.co.ug, US Nodes
+host-suffix, google.co.uk, US Nodes
+host-suffix, google.com.uy, US Nodes
+host-suffix, google.co.uz, US Nodes
+host-suffix, google.com.vc, US Nodes
+host-suffix, google.co.ve, US Nodes
+host-suffix, google.co.vi, US Nodes
+host-suffix, google.com.vn, US Nodes
+host-suffix, google.vu, US Nodes
+host-suffix, google.ws, US Nodes
+host-suffix, google.rs, US Nodes
+host-suffix, google.co.za, US Nodes
+host-suffix, google.co.zm, US Nodes
+host-suffix, google.co.zw, US Nodes
+host-suffix, google.cat, US Nodes
+host-suffix, google, US Nodes
+host-suffix, ggpht.com, US Nodes
+host-suffix, googleapis.com, US Nodes
+host-suffix, googleapis-cn.com, US Nodes
+host-suffix, googleusercontent.com, US Nodes
+host-suffix, gstatic.com, US Nodes
+host-suffix, gstatic.cn, US Nodes
+host-suffix, gvt2.com, US Nodes
+host-suffix, gmail.com, US Nodes
+host-suffix, googlemail.com, US Nodes
+host-suffix, googlemaps.com, US Nodes

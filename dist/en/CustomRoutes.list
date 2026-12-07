@@ -1,0 +1,81 @@
+# 公共补充分流；优先于Managed.list；个人域名/IP和冲突例外留在私有主配置。
+host, safebrowsing.urlsec.qq.com, direct
+host, aistudio.google.com, OpenAI
+host, ai.google.dev, OpenAI
+host, generativelanguage.googleapis.com, OpenAI
+host-suffix, xn--mes358a9urctx.com, Auto Select
+host-suffix, cloudnium.net, Auto Select
+host-suffix, v2ex.pro, Auto Select
+host-suffix, windscribe.com, Auto Select
+host-suffix, novixlink.com, Auto Select
+host-suffix, mediabox.cloud, US Nodes
+host-suffix, pqjc.site, Auto Select
+host-suffix, giffgaff.com, Auto Select
+host-suffix, simpanda.cc, Auto Select
+host-suffix, nodeseek.com, Auto Select
+host-suffix, xsus1.com, Auto Select
+host-suffix, cjtcle.cn, Auto Select
+host-suffix, xsus2.com, Auto Select
+host-suffix, student.frp.gs, US Nodes
+host-suffix, surrit.com, Auto Select
+host-suffix, oraclecloud.com, Auto Select
+host-suffix, luckytruth.xyz, Auto Select
+host-suffix, myavlive.com, reject
+host-suffix, v1.mk, Auto Select
+host-suffix, tagss.pro, Auto Select
+host-suffix, kkhhyytt.cn, Auto Select
+host-suffix, youlian81.com, Auto Select
+host-suffix, ollama.com, Auto Select
+host-suffix, dartpad.dev, Auto Select
+host-suffix, shanhai.me, Auto Select
+host-suffix, autocode.space, US Nodes
+host-suffix, coinepay.net, US Nodes
+host-suffix, bpay.net, US Nodes
+host-suffix, linux.do, Auto Select
+host-suffix, freedom.gov, Auto Select
+host-suffix, dns-finder.com, Auto Select
+host-suffix, ggjav.com, Auto Select
+host-suffix, hohoj.tv, Auto Select
+host-keyword, missav, Auto Select
+host-suffix, c.gle, US Nodes
+host-suffix, app-analytics-services.com, US Nodes
+host-suffix, www.gstatic.com, US Nodes
+host, cdn.usefathom.com, US Nodes
+host-suffix, psu.edu, US Nodes
+host, ems.youku.com, reject
+host-suffix, h-adashx.ut.taobao.com, reject
+host-keyword, mitce.com, Auto Select
+host-keyword, mojie, Auto Select
+host-suffix, telephony.goog, US Nodes
+host-suffix, upwork.com, Auto Select
+host-suffix, bai.gay, Auto Select
+host-suffix, lndy.xyz, Auto Select
+host-suffix, jable.tv, Auto Select
+host, aosulife.com, Auto Select
+host-keyword, pangolin-sdk-toutiao, reject
+host, pay.wechat.com, direct
+host-suffix, dw.com, Auto Select
+host-keyword, ixdzs, Auto Select
+host-suffix, down.zmxs.net, Auto Select
+host-suffix, xsus.wiki, Auto Select
+host-suffix, piaotia.com, Auto Select
+host-suffix, xsus.cloud, Auto Select
+host-suffix, rfi.fr, Auto Select
+host-suffix, xsus.us, Auto Select
+host-suffix, twblogs.net, Auto Select
+host-suffix, quanben.io, US Nodes
+host-suffix, zhenhun.net, Auto Select
+host-suffix, piaotian.com, Auto Select
+host-suffix, hsforms.net, US Nodes
+host-suffix, hsforms.com, US Nodes
+host-suffix, usefathom.com, US Nodes
+host-suffix, jcbb.info, Airport Services
+host-suffix, sub.xsus.io, Airport Services
+host, ios.chat.openai.com, OpenAI
+host-suffix, jcbb.cc, Airport Services
+host-suffix, ptwxz.com, Auto Select
+host-suffix, microsoftonline.com, direct
+host-suffix, outlook.com, direct
+host-suffix, hotmail.com, direct
+# 保留旧本地 YouTube 登录例外；GoogleNonAI 停用时恢复原策略。
+host-suffix, accounts.youtube.com, Auto Select

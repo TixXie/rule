@@ -1,0 +1,8 @@
+# QX 原生三字段规则；由 tools/compile_rules.py 从仓库源列表生成。
+# 源列表的作者和来源注释保留在仓库根目录；本文件不是第三方脚本。
+# Source: iOSUpdate.list
+# Policy: reject
+host, mesu.apple.com, reject
+host, gdmf.apple.com, reject
+host, updates-http.cdn-apple.com, reject
+host, xp.apple.com, reject

@@ -7,7 +7,9 @@ from pathlib import Path
 import re
 import zipfile
 from build_qx import parse_sections, live
-from google_non_ai_resource import attach_resource, prioritize_a1, LOCAL_ACCOUNT, URL
+from google_non_ai_resource import attach_resource, LOCAL_ACCOUNT, URL
+from qx_node_order import sort_servers, sort_policies, node_tag, active, restore_geolocation, check_order, GEO_LOCATION
+from english_qx import build_resources, convert, check_profile
 from profile_checks import check_server_check_urls
 from check_google_routes import check as check_routes
 from desktop_route_additions import add_routes, check_routes as check_desktop_routes
@@ -32,36 +34,39 @@ def build(source, output, original_backup):
     if not {'policy', 'server_local', 'server_remote', 'mitm'} <= parse_sections(original_bytes.decode()).keys():
         raise ValueError('The original backup is not a complete QX profile')
     before = parse_sections(original)
-    text = replace_section(original, 'policy', prioritize_a1(before['policy']))
+    tags = {node_tag(line) for line in before['server_local'] if active(line)}
+    text = replace_section(original, 'policy', sort_policies(before['policy'], tags))
+    text = replace_section(text, 'server_local', sort_servers(before['server_local']))
+    text = replace_section(text, 'general', restore_geolocation(before['general']))
     text = replace_section(text, 'filter_remote', attach_resource(before['filter_remote']))
     local = add_routes([line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT])
     text = replace_section(text, 'filter_local', local)
     after = parse_sections(text)
-    untouched = [name for name in before if name not in {'policy', 'filter_remote', 'filter_local'}]
+    untouched = [name for name in before if name not in {'policy', 'filter_remote', 'filter_local', 'server_local', 'general'}]
     assert all(before[name] == after[name] for name in untouched)
-    assert before['server_local'] == after['server_local']
+    order_checks = check_order(before, after)
+    assert after['general'] == restore_geolocation(before['general'])
     old_policies = {line.split('=', 1)[1].split(',', 1)[0].strip(): line for line in live(before['policy'])}
     new_policies = {line.split('=', 1)[1].split(',', 1)[0].strip(): line for line in live(after['policy'])}
     assert old_policies.keys() == new_policies.keys()
     for name, old in old_policies.items():
         new = new_policies[name]
-        if name not in {'自动选择', '美国节点'}:
-            assert old == new
-            continue
         old_members = [v.strip() for v in old.split('=', 1)[1].split(',')[1:]]
         new_members = [v.strip() for v in new.split('=', 1)[1].split(',')[1:]]
         assert sorted(old_members) == sorted(new_members)
-        assert max(i for i, v in enumerate(new_members) if 'A1' in v) < min(i for i, v in enumerate(new_members) if 'E2' in v)
-        novix = [v for v in old_members if 'novixlink' in v.lower() or v == 'VPS-US-Reality']
-        assert novix and new_members[-len(novix):] == novix
     assert after['filter_local'] == local
     assert [line for line in live(after['filter_remote']) if not line.startswith(URL)] == live(before['filter_remote'])
-    checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'all_A1_before_E2_in_requested_groups': True, 'other_nine_policies_unchanged': True, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
+    build_resources(repo)
+    chinese_text = text
+    text = convert(text)
+    english_checks = check_profile(chinese_text, text, repo)
+    checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'node_order': order_checks, 'geo_location_checker': GEO_LOCATION, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
     checks['domain_route_checks'] = check_routes(repo)
+    checks['English_names'] = english_checks
+    checks['geolocation_script_sha256'] = hashlib.sha256((repo/'scripts/geo-location-en.js').read_bytes()).hexdigest()
     checks['desktop_route_additions'] = check_desktop_routes(repo, after['filter_local'])
     checks['original_backup_path'] = str(original_backup.resolve())
     checks['original_backup_sha256'] = hashlib.sha256(original_bytes).hexdigest()
-    checks['NovixLink_IX_and_direct_last_in_requested_groups'] = True
     output.mkdir(parents=True, exist_ok=True, mode=0o700)
     output.chmod(0o700)
     def write(name, body):
@@ -77,20 +82,21 @@ def build(source, output, original_backup):
     (output/'原配置备份.conf').chmod(0o600)
     write('上版整理配置备份.conf', original)
     write('静态验证.json', json.dumps(checks, ensure_ascii=False, indent=2)+'\n')
-    write('使用说明.md', f'''# Google 非 AI 独立分流与 A1 优先版
+    write('使用说明.md', f'''# QX：IX 优先、英文名称、中文注释
 
 导入「主配置.conf」，保持分流模式。完整包含私人节点、机场订阅和原有 MITM 证书，请勿公开。
 
-- Google 搜索、YouTube、Gmail、地图、Drive 等常用域名使用原有「美国节点」组；不增加首页分组。
-- 「自动选择」「美国节点」中全部 E2 放到全部 A1 后面，包括直连 A1 在 IX E2 前。同类候选保留原顺序；其余 9 个组不变。
-- 美国 NovixLink 的 IX 与直连（VPS-US-Reality）入口在上述两个组中都放到末尾；OpenAI 等其他组保持原值。
+- Google 搜索、YouTube、Gmail、地图、Drive 等常用域名使用 US Nodes（美国节点）组；不增加首页分组。
+- 全部非 URL 测速组内的具体节点，以及 server_local，统一按 IX A1 → IX E2 → IX NovixLink → 直连 A1 → 直连 E2 → 直连 NovixLink 排序。同类保留原顺序；策略组引用和机场测速参数不变。OpenAI 与自建手选同样按此规则排序，OpenAI 默认首个候选为美国 IX A1；QX 已保存的手选状态可能仍需手动切换。
+- 恢复 IP 归属地显示：国旗、英文国家/城市、运营商、IP 和时区；使用原 ip-api.com HTTP 接口，英文格式化脚本在自己的规则仓库维护。实际显示依赖查询服务和客户端。
+- 节点名、策略组名和资源标签使用英文；注释保留中文。分流中的策略引用同步更新为英文，使用独立的 dist/en 资源，不改变旧中文规则。
 - Google AI 核心域名继续使用 OpenAI（Gemini、AI Studio、NotebookLM、Vertex、Code Assist、Antigravity 等）；原广告拒绝和安全浏览例外保留。
 - 已补入电脑新增的 17 条网站分流及 13 条 AI 分流：Claude/ai.studio、Figma、Threads、Mapbox、开发工具与机场网站等；Gemini 补充域名和 Grok/Antigravity/Copilot 等关键词走 OpenAI。Mapbox 的原 Google 组映射为美国节点；365vpn.org 按域名后缀覆盖其子域。
-- 在分流资源列表单独启用/停用「Google非AI（美国）」，与 iOS 更新资源独立。不要设置资源强制策略，否则会覆盖 AI 与广告例外。
+- 在分流资源列表单独启用/停用 Google Non-AI (US)，与 iOS Update Blocking 独立。不要设置资源强制策略，否则会覆盖 AI 与广告例外。
 - 四个资源顺序：iOS 更新 → Google 非 AI → 补充分流 → 统一分流。若使用分流匹配优化，资源也包含原有 Google 精确域名例外的对应覆盖规则。
 - 原 accounts.youtube.com 本地规则移入补充分流；停用 Google 资源后恢复原「自动选择」。搜索恢复常规自动选择，YouTube 恢复流媒体策略。其他规则保持原有行为。
 
-独立规则链接：{URL}
+独立规则链接：{URL.replace('/dist/', '/dist/en/')}
 
 「原配置备份.conf」为最初未整理的原始配置，按原文件字节保存；「上版整理配置备份.conf」为本工具修改前的整理版。日常使用「主配置.conf」。原始备份保留当时节点地址及规则，只作历史备份，不保证当前可用。
 
@@ -100,7 +106,7 @@ def build(source, output, original_backup):
 
 圣何塞第二台 E2 仍沿用旧 E2 上原抢购脚本与 TG 通知；完成接入后会按此规则再次生成本目录配置包，未提前加入占位节点。
 ''')
-    archive = output/'QX_Google非AI_A1优先_私有配置包.zip'
+    archive = output/'QX_IX优先_英文名称_私有配置包.zip'
     temporary = archive.with_suffix('.zip.new')
     with zipfile.ZipFile(temporary, 'w', zipfile.ZIP_DEFLATED) as target:
         for name in ['主配置.conf', '使用说明.md', '静态验证.json', '原配置备份.conf', '上版整理配置备份.conf']:

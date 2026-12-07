@@ -78,22 +78,6 @@ def attach_resource(lines):
     return remaining[:index]+[resource]+remaining[index:]
 
 
-def prioritize_a1(lines):
-    result = []
-    for line in lines:
-        if line.strip() and not line.lstrip().startswith(('#', ';', '//')):
-            kind, body = line.split('=', 1)
-            parts = [part.strip() for part in body.split(',')]
-            if parts[0] in {'自动选择', '美国节点'}:
-                candidates = parts[1:]
-                novix = [v for v in candidates if 'novixlink' in v.lower() or v == 'VPS-US-Reality']
-                regular = [v for v in candidates if v not in novix]
-                ordered = [v for v in regular if 'e2' not in v.lower()]+[v for v in regular if 'e2' in v.lower()]+novix
-                line = kind+'='+', '.join([parts[0]]+ordered)
-        result.append(line)
-    return result
-
-
 if __name__ == '__main__':
     repo = Path(__file__).resolve().parents[1]
     protect_core(repo)

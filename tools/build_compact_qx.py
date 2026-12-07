@@ -7,7 +7,9 @@ from build_qx import parse_sections, live
 from build_feature_qx import render
 from compact_policy import compact_policies, map_filter, FIXED_POLICIES
 from ios_update_resource import split_update_resource, attach_update_resource
-from google_non_ai_resource import attach_resource, prioritize_a1, LOCAL_ACCOUNT
+from google_non_ai_resource import attach_resource, LOCAL_ACCOUNT
+from qx_node_order import sort_servers, sort_policies, node_tag, active, restore_geolocation
+from english_qx import build_resources, convert
 
 
 def rewrite_public_filters(repo):
@@ -31,7 +33,10 @@ def build_compact(source, output, repo, airport_mode):
         if values[0] in FIXED_POLICIES and (kind != 'static' or values[1] != FIXED_POLICIES[values[0]]):
             raise ValueError('Source configuration default differs from fixed action; review before hiding the group')
     sections = {key: list(value) for key, value in original.items()}
-    sections['policy'] = prioritize_a1(compact_policies(sections['policy'], airport_mode))
+    tags = {node_tag(line) for line in sections['server_local'] if active(line)}
+    sections['policy'] = sort_policies(compact_policies(sections['policy'], airport_mode), tags)
+    sections['server_local'] = sort_servers(sections['server_local'])
+    sections['general'] = restore_geolocation(sections['general'])
     sections['filter_local'] = [map_filter(line) for line in sections['filter_local']]
     public = rewrite_public_filters(repo)
     update_resource = split_update_resource(repo)
@@ -41,8 +46,9 @@ def build_compact(source, output, repo, airport_mode):
     for name in ['原始配置备份.conf','证书检查.json','资源版本清单.json','个人域名保留.json']:
         if (source/name).exists():
             shutil.copy2(source/name, output/name)
-    text = render(sections)
-    text = '# QX 机场自动与首页精简版：A1优先于E2；机场手动启用、内部检测；AI默认手选美国自建。\n'+text.split('\n',1)[1]
+    build_resources(repo)
+    text = convert(render(sections))
+    text = '# QX 机场自动与首页精简版：IX优先、层内A1优先于E2；机场手动启用、内部检测；AI默认美国IX A1，可手选。\n'+text.split('\n',1)[1]
     (output/'主配置.conf').write_text(text)
     evidence = {'profile':'compact_homepage', 'airport_mode':airport_mode,
                 'manual_source_selection':True, 'self_hosted_automatic_pools_include_airports':False,
@@ -63,14 +69,14 @@ def usage(airport_mode):
     mode = '故障切换：按候选顺序选择第一个可用节点；不是定期挑最低延迟' if airport_mode == 'available' else '自动测速：使用时每600秒检查，50ms容差，空闲时不强制定时测速'
     return f'''# QX 机场自动与首页精简版
 
-日常独立导入“主配置.conf”，使用分流模式。Final默认选“自动选择”：仍是A1优先于E2，机场不会自动混进这两组。
+日常独立导入“主配置.conf”，使用分流模式。Final默认选“自动选择”：仍是IX优先、层内A1优先于E2，机场不会自动混进这两组。
 
 ## 手选的是来源，机场内部自动
 
 - Final或业务组：手动选择“自动选择”“自建手选”或“机场自动”等来源。
 - “机场自动”内部：{mode}。只匹配原3个启用机场订阅，过滤流量/到期等提示节点。
 - “机场美国自动”同样自动检测，但只匹配美国机场节点；保留此组，避免把美国机场自动混入自建美国主备池。
-- OpenAI默认仍手选具体美国自建节点。需要机场时，手动把OpenAI切到“机场美国自动”；这时才使用其内部自动选择，出口可能随测速或可用性变化而切换。
+- OpenAI默认首个候选为美国IX A1，可手选具体美国自建节点。需要机场时，手动把OpenAI切到“机场美国自动”；这时才使用其内部自动选择，出口可能随测速或可用性变化而切换。
 - 流媒体和其他国外流媒体合并为“流媒体”。首页组数由16减为11。
 
 ## 不常修改的四项

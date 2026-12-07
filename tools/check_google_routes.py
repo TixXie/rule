@@ -1,7 +1,7 @@
 """Check enabled/disabled domain routing under common QX matching modes."""
 import json
 from pathlib import Path
-from google_non_ai_resource import rows, suffix_match, attach_resource, prioritize_a1, URL
+from google_non_ai_resource import rows, suffix_match, attach_resource, URL
 
 
 def route(host, rules, mode):
@@ -41,9 +41,6 @@ def check(repo):
     for host in ['notgoogle.com', 'google.com.example.org', 'gemini.com']:
         assert route(host, optional, 'ordered') is None, host
     assert route('gemini.com', fallback, 'ordered') != 'OpenAI'
-    original = ['available=自动选择, IX-E2, 深圳IX-美国NovixLink, IX-A1, VPS-US-Reality, direct-A1, direct-E2', 'static=OpenAI, US-E2, US-A1', 'available=美国节点, VPS-US-Reality, US-E2, 深圳IX-美国NovixLink, US-A1']
-    assert prioritize_a1(original) == ['available=自动选择, IX-A1, direct-A1, IX-E2, direct-E2, 深圳IX-美国NovixLink, VPS-US-Reality', original[1], 'available=美国节点, US-A1, US-E2, VPS-US-Reality, 深圳IX-美国NovixLink']
-    assert prioritize_a1(prioritize_a1(original)) == prioritize_a1(original)
     resources = [URL+', tag=Google, enabled=false', 'https://example.org/dist/CustomRoutes.list, enabled=true']
     assert attach_resource(attach_resource(resources)) == attach_resource(resources)
     assert 'enabled=false' in attach_resource(resources)[0]

@@ -1,14 +1,16 @@
 # TixXie 的 Quantumult X 配置与规则
 
-分支：`quantumultx`。普通流量 **A1 优先于 E2、机场手动启用、内部自动检测**；AI默认手选美国自建，手动启用机场美国备用后才使用其内部自动检测。
+分支：`quantumultx`。普通流量 **IX 优先，IX 内 A1 优先于 E2，直连在后；机场手动启用、内部自动检测**；AI 的默认首个候选为美国 IX A1，手动启用机场美国备用后才使用其内部自动检测。
 
 Google 搜索、YouTube 等普通服务通过独立 [GoogleNonAI.list](https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/GoogleNonAI.list) 使用「美国节点」，可像 iOS 更新资源一样单独停用；Google AI 核心域名保留 OpenAI，广告拒绝与安全浏览例外保留。不要给该资源设置 force-policy。详见 [Google 分流说明](audit/GOOGLE_NON_AI.md)。
+
+最新包的节点名、策略组名和资源标签为英文，注释保留中文；英语策略资源在 `dist/en/`，原中文资源继续保留。已恢复国旗、英文国家/城市、运营商及 IP 详情显示。非 URL 测速组（含 OpenAI、Self Hosted）与 server_local 统一按上述顺序；两个机场 URL 测速组保持原参数。
 
 日常使用[远程优先版](audit/MANAGED_RESOURCES.md)：四个远程分流资源（独立iOS更新拦截、独立Google非AI、补充分流、总规则）、一个远程重写资源；本地仅保留私网、个人例外、冲突优先规则和末尾兜底。91个上游资源快照及4个自有补丁在本仓库维护；只有明确禁止Fork的12306脚本仍用原作者固定版本。无私人资料的模板见`managed.conf.template`。下方`main.conf.template`仍保留为精简排错版。
 
 最新日常配置将机场组改为自动检测，保留手动选择自建/机场的入口；流媒体合并为一组。国内影音、苹果服务、广告拦截直接固定原默认动作，iOS更新拦截单独使用`dist/iOSUpdate.list`，需要更新时取消勾选该资源即可；首页仍为11组。新总规则`dist/ManagedCore.list`不包含这4条拦截，旧Managed.list保留原逻辑。详见[资源管理说明](audit/MANAGED_RESOURCES.md)。
 
-机场内部使用`url-latency-benchmark`：使用期间每600秒检查、50ms容差，空闲时不强制定时测速；自建两组继续使用`available`按候选顺序优先，全部 E2 放在全部 A1 后。机场仍需要在Final或业务组手动启用。
+机场内部使用`url-latency-benchmark`：使用期间每600秒检查、50ms容差，空闲时不强制定时测速；自建两组继续使用`available`按候选顺序优先，全部 IX 在直连前，层内 A1 在 E2 前。机场仍需要在Final或业务组手动启用。
 
 ## 文件分工
 
@@ -37,7 +39,7 @@ python3 tools/build_qx.py --input /私有目录/原始配置.conf --output /私�
 
 ## 主备行为
 
-- 普通两个组使用 QX 原生 `available`，只列真实自建节点，全部 E2 放在全部 A1 后，同类保留原顺序（直连 A1 也在 IX E2 前）；不嵌套机场策略。
+- 普通两个组使用 QX 原生 `available`，只列真实自建节点，IX A1 → IX E2 → IX NovixLink → 直连 A1 → 直连 E2 → 直连 NovixLink，同类保留原顺序；不嵌套机场策略。
 - 选择第一条可用候选，不按最低延迟选择。原生检测按使用及可用性触发，不承诺主动定时回切；IX 恢复后需要时手动测速刷新。
 - 两层全不可用也不会自动启用机场；用户在 `Final` 或业务组手选机场。
 - AI 和机场美国子组均为静态手选，不依赖 available 或自动测速。
