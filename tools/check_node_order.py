@@ -1,5 +1,5 @@
 """Check failover and manual defaults, preserving latency-based selection."""
-from qx_node_order import sort_policies, sort_servers, node_tag, restore_geolocation, GEO_LOCATION
+from qx_node_order import sort_policies, sort_servers, node_tag, remove_custom_geolocation
 
 
 def check():
@@ -19,10 +19,11 @@ def check():
     ordered_servers = sort_servers(servers)
     assert [node_tag(line) for line in ordered_servers if line] == expected
     assert sort_servers(ordered_servers) == ordered_servers
-    for lines in [[], ['server_check_timeout=5000', ''], ['geo_location_checker=disabled', '']]:
-        restored = restore_geolocation(lines)
-        assert restored.count(GEO_LOCATION) == 1
-        assert restore_geolocation(restored) == restored
+    for lines in [[], ['server_check_timeout=5000', ''], ['geo_location_checker=disabled', ''], ['geo_location_checker=http://example.org/json, https://example.org/script.js', 'server_check_timeout=5000', '']]:
+        removed = remove_custom_geolocation(lines)
+        assert all(not row.startswith('geo_location_checker=') for row in removed)
+        assert removed == [row for row in lines if not row.startswith('geo_location_checker=')]
+        assert remove_custom_geolocation(removed) == removed
     return {'static_and_available_IX_A1_defaults': True,
             'IX_E2_and_IX_Novix_before_direct_A1': True,
             'latency_and_group_references_unchanged': True,

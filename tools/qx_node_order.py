@@ -1,9 +1,6 @@
 """Apply IX-first node order without changing latency-based policies."""
 import re
 
-GEO_LOCATION = 'geo_location_checker=http://ip-api.com/json/?lang=en, https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/geo-location-en-v2.js'
-
-
 def active(line):
     return bool(line.strip()) and not line.lstrip().startswith(('#', ';', '//', '-'))
 
@@ -42,17 +39,8 @@ def sort_policies(lines, node_tags):
     return result
 
 
-def restore_geolocation(lines):
-    result = list(lines)
-    indices = [i for i, line in enumerate(result) if active(line) and line.split('=', 1)[0].strip() == 'geo_location_checker']
-    if indices:
-        result[indices[0]] = GEO_LOCATION
-        for i in reversed(indices[1:]):
-            del result[i]
-    else:
-        index = next((i for i, line in enumerate(result) if not line.strip()), len(result))
-        result.insert(index, GEO_LOCATION)
-    return result
+def remove_custom_geolocation(lines):
+    return [line for line in lines if not (active(line) and line.split('=', 1)[0].strip() == 'geo_location_checker')]
 
 
 def check_order(before, after):

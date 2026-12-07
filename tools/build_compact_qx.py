@@ -8,7 +8,7 @@ from build_feature_qx import render
 from compact_policy import compact_policies, map_filter, FIXED_POLICIES
 from ios_update_resource import split_update_resource, attach_update_resource
 from google_non_ai_resource import attach_resource, LOCAL_ACCOUNT
-from qx_node_order import sort_servers, sort_policies, node_tag, active, restore_geolocation
+from qx_node_order import sort_servers, sort_policies, node_tag, active, remove_custom_geolocation
 from english_qx import build_resources, convert
 from qx_delivery_settings import normalize_subscriptions, final_last
 
@@ -37,7 +37,7 @@ def build_compact(source, output, repo, airport_mode):
     tags = {node_tag(line) for line in sections['server_local'] if active(line)}
     sections['policy'] = sort_policies(compact_policies(sections['policy'], airport_mode), tags)
     sections['server_local'] = sort_servers(sections['server_local'])
-    sections['general'] = restore_geolocation(sections['general'])
+    sections['general'] = remove_custom_geolocation(sections['general'])
     sections['server_remote'] = normalize_subscriptions(sections['server_remote'])
     sections['policy'] = final_last(sections['policy'])
     sections['filter_local'] = [map_filter(line) for line in sections['filter_local']]

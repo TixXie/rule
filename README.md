@@ -4,7 +4,7 @@
 
 Google 搜索、YouTube 等普通服务通过独立 [GoogleNonAI.list](https://raw.githubusercontent.com/TixXie/rule/quantumultx/dist/GoogleNonAI.list) 使用「美国节点」，可像 iOS 更新资源一样单独停用；Google AI 核心域名保留 OpenAI，广告拒绝与安全浏览例外保留。不要给该资源设置 force-policy。详见 [Google 分流说明](audit/GOOGLE_NON_AI.md)。
 
-最新包的节点名、策略组名和资源标签为英文，注释保留中文；英语策略资源在 `dist/en/`，原中文资源继续保留。已恢复国旗、英文国家/城市、运营商及 IP 详情显示。非 URL 测速组（含 OpenAI、Self Hosted）与 server_local 统一按上述顺序；两个机场 URL 测速组保持原参数。
+最新包的节点名、策略组名和资源标签为英文，注释保留中文；英语策略资源在 `dist/en/`，原中文资源继续保留。自定义 IP 归属地显示已按用户备用方案移除，使用 QX 默认状态显示。非 URL 测速组（含 OpenAI、Self Hosted）与 server_local 统一按上述顺序；两个机场 URL 测速组保持原参数。
 
 日常使用[远程优先版](audit/MANAGED_RESOURCES.md)：四个远程分流资源（独立iOS更新拦截、独立Google非AI、补充分流、总规则）、一个远程重写资源；本地仅保留私网、个人例外、冲突优先规则和末尾兜底。91个上游资源快照及4个自有补丁在本仓库维护；只有明确禁止Fork的12306脚本仍用原作者固定版本。无私人资料的模板见`managed.conf.template`。下方`main.conf.template`仍保留为精简排错版。
 
@@ -12,7 +12,7 @@ Google 搜索、YouTube 等普通服务通过独立 [GoogleNonAI.list](https://r
 
 机场内部使用`url-latency-benchmark`：使用期间每600秒检查、50ms容差，空闲时不强制定时测速；自建两组继续使用`available`按候选顺序优先，全部 IX 在直连前，层内 A1 在 E2 前。机场仍需要在Final或业务组手动启用。
 
-当前交付目录只有 `Latest/主配置.conf` 一份主配置；包放 `Packages`，旧版本放 `Archive`，接入维护工具放 `Maintenance`。订阅全部使用 `#UA=1` 和解析器，Final 显示在 TikTok 后。IP 查询 v2 修正状态码类型兼容，错误时显示原因，设备实际显示仍需导入验证。
+当前交付目录只有 `Latest/主配置.conf` 一份主配置；包放 `Packages`，旧版本放 `Archive`，接入维护工具放 `Maintenance`。订阅全部使用 `#UA=1` 和解析器，Final 显示在 TikTok 后。IP 查询 v2 在用户导入后仍未恢复显示，当前已移除自定义查询配置；旧脚本保留供历史配置使用。
 
 ## 文件分工
 

@@ -8,7 +8,7 @@ import re
 import zipfile
 from build_qx import parse_sections, live
 from google_non_ai_resource import attach_resource, LOCAL_ACCOUNT, URL
-from qx_node_order import sort_servers, sort_policies, node_tag, active, restore_geolocation, check_order, GEO_LOCATION
+from qx_node_order import sort_servers, sort_policies, node_tag, active, remove_custom_geolocation, check_order
 from english_qx import build_resources, convert, check_profile
 from profile_checks import check_server_check_urls
 from check_google_routes import check as check_routes
@@ -38,7 +38,7 @@ def build(source, output, original_backup):
     tags = {node_tag(line) for line in before['server_local'] if active(line)}
     text = replace_section(original, 'policy', sort_policies(before['policy'], tags))
     text = replace_section(text, 'server_local', sort_servers(before['server_local']))
-    text = replace_section(text, 'general', restore_geolocation(before['general']))
+    text = replace_section(text, 'general', remove_custom_geolocation(before['general']))
     text = replace_section(text, 'filter_remote', attach_resource(before['filter_remote']))
     local = add_routes([line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT])
     text = replace_section(text, 'filter_local', local)
@@ -46,7 +46,7 @@ def build(source, output, original_backup):
     untouched = [name for name in before if name not in {'policy', 'filter_remote', 'filter_local', 'server_local', 'general'}]
     assert all(before[name] == after[name] for name in untouched)
     order_checks = check_order(before, after)
-    assert after['general'] == restore_geolocation(before['general'])
+    assert after['general'] == remove_custom_geolocation(before['general'])
     old_policies = {line.split('=', 1)[1].split(',', 1)[0].strip(): line for line in live(before['policy'])}
     new_policies = {line.split('=', 1)[1].split(',', 1)[0].strip(): line for line in live(after['policy'])}
     assert old_policies.keys() == new_policies.keys()
@@ -64,10 +64,9 @@ def build(source, output, original_backup):
     converted = parse_sections(text)
     text = replace_section(text, 'server_remote', normalize_subscriptions(converted['server_remote']))
     text = replace_section(text, 'policy', final_last(converted['policy']))
-    checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'node_order': order_checks, 'geo_location_checker': GEO_LOCATION, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
+    checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'node_order': order_checks, 'custom_geo_location_checker_removed': True, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
     checks['domain_route_checks'] = check_routes(repo)
     checks['English_names'] = english_checks
-    checks['geolocation_script_sha256'] = hashlib.sha256((repo/'scripts/geo-location-en-v2.js').read_bytes()).hexdigest()
     checks['subscriptions_UA1_and_parser_enabled'] = True
     checks['subscription_enabled_states_preserved'] = True
     checks['Final_last_after_TikTok'] = True
@@ -102,7 +101,7 @@ def build(source, output, original_backup):
 
 - Google 搜索、YouTube、Gmail、地图、Drive 等常用域名使用 US Nodes（美国节点）组；不增加首页分组。
 - 全部非 URL 测速组内的具体节点，以及 server_local，统一按 IX A1 → IX E2 → IX NovixLink → 直连 A1 → 直连 E2 → 直连 NovixLink 排序。同类保留原顺序；策略组引用和机场测速参数不变。OpenAI 与自建手选同样按此规则排序，OpenAI 默认首个候选为美国 IX A1；QX 已保存的手选状态可能仍需手动切换。
-- 恢复 IP 归属地显示：国旗、英文国家/城市、运营商、IP 和时区；使用原 ip-api.com HTTP 接口，英文格式化脚本在自己的规则仓库维护。实际显示依赖查询服务和客户端。
+- 按用户要求移除未能恢复的自定义 IP 归属地显示：主配置不再引用 ip-api.com 或格式化脚本，使用 QX 默认状态显示。旧脚本仅保留供历史配置使用。
 - 节点名、策略组名和资源标签使用英文；注释保留中文。分流中的策略引用同步更新为英文，使用独立的 dist/en 资源，不改变旧中文规则。
 - 全部 7 项订阅统一为 #UA=1，并启用 opt-parser=true；原认证地址和订阅启停状态保留。导入后手动刷新启用的订阅。Final 组位于 TikTok 后，分流兜底 final, Final 保留。
 - Google AI 核心域名继续使用 OpenAI（Gemini、AI Studio、NotebookLM、Vertex、Code Assist、Antigravity 等）；原广告拒绝和安全浏览例外保留。
@@ -117,7 +116,7 @@ Latest 目录只有一份可导入的「主配置.conf」。最初未整理的�
 
 这是域名分流：Google AI 与普通产品共享的登录、静态文件域名随普通服务处理；同一个搜索域名内的 AI 内容无法按域名区分。未新增 MITM 或 URL 解密。
 
-节点、订阅认证、DNS、证书及机场测速设置均保留。IP 接口和脚本下载已实测可达，v2 修正状态码类型兼容并显式显示失败原因；尚未确认这就是此前“运行中”的唯一原因。按用户选择不导入、不重连电脑 QX；实际 IP 卡片显示待用户导入验证。
+节点、订阅认证、DNS、证书及机场测速设置均保留。用户导入 v2 后仍报告只有“运行中”，界面复查确认该现象，但未定位客户端执行失败的确切原因；按用户授权的备用方案移除自定义查询。未修改或重连电脑正在运行的 QX 配置，需要用户导入本次最新版。
 
 圣何塞第二台 E2 仍沿用旧 E2 上原抢购脚本与 TG 通知；完成接入后会按此规则再次生成本目录配置包，未提前加入占位节点。
 ''')
