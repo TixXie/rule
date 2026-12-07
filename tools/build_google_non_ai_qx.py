@@ -10,6 +10,7 @@ from build_qx import parse_sections, live
 from google_non_ai_resource import attach_resource, prioritize_a1, LOCAL_ACCOUNT, URL
 from profile_checks import check_server_check_urls
 from check_google_routes import check as check_routes
+from desktop_route_additions import add_routes, check_routes as check_desktop_routes
 
 
 def replace_section(text, name, lines):
@@ -33,7 +34,8 @@ def build(source, output, original_backup):
     before = parse_sections(original)
     text = replace_section(original, 'policy', prioritize_a1(before['policy']))
     text = replace_section(text, 'filter_remote', attach_resource(before['filter_remote']))
-    text = replace_section(text, 'filter_local', [line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT])
+    local = add_routes([line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT])
+    text = replace_section(text, 'filter_local', local)
     after = parse_sections(text)
     untouched = [name for name in before if name not in {'policy', 'filter_remote', 'filter_local'}]
     assert all(before[name] == after[name] for name in untouched)
@@ -52,10 +54,11 @@ def build(source, output, original_backup):
         assert max(i for i, v in enumerate(new_members) if 'A1' in v) < min(i for i, v in enumerate(new_members) if 'E2' in v)
         novix = [v for v in old_members if 'novixlink' in v.lower() or v == 'VPS-US-Reality']
         assert novix and new_members[-len(novix):] == novix
-    assert after['filter_local'] == [line for line in before['filter_local'] if line.strip() != LOCAL_ACCOUNT]
+    assert after['filter_local'] == local
     assert [line for line in live(after['filter_remote']) if not line.startswith(URL)] == live(before['filter_remote'])
     checks = {'source_sha256': hashlib.sha256(original.encode()).hexdigest(), 'profile_sha256': hashlib.sha256(text.encode()).hexdigest(), 'unchanged_sections': untouched, 'policy_groups': len(new_policies), 'local_node_entries': len(live(after['server_local'])), 'same_policy_members': True, 'all_A1_before_E2_in_requested_groups': True, 'other_nine_policies_unchanged': True, 'youtube_account_exception_moved_to_public_fallback': True, 'server_check_urls': check_server_check_urls(text), 'QX_import_and_device_tested': False}
     checks['domain_route_checks'] = check_routes(repo)
+    checks['desktop_route_additions'] = check_desktop_routes(repo, after['filter_local'])
     checks['original_backup_path'] = str(original_backup.resolve())
     checks['original_backup_sha256'] = hashlib.sha256(original_bytes).hexdigest()
     checks['NovixLink_IX_and_direct_last_in_requested_groups'] = True
@@ -82,6 +85,7 @@ def build(source, output, original_backup):
 - 「自动选择」「美国节点」中全部 E2 放到全部 A1 后面，包括直连 A1 在 IX E2 前。同类候选保留原顺序；其余 9 个组不变。
 - 美国 NovixLink 的 IX 与直连（VPS-US-Reality）入口在上述两个组中都放到末尾；OpenAI 等其他组保持原值。
 - Google AI 核心域名继续使用 OpenAI（Gemini、AI Studio、NotebookLM、Vertex、Code Assist、Antigravity 等）；原广告拒绝和安全浏览例外保留。
+- 已补入电脑新增的 17 条网站分流及 13 条 AI 分流：Claude/ai.studio、Figma、Threads、Mapbox、开发工具与机场网站等；Gemini 补充域名和 Grok/Antigravity/Copilot 等关键词走 OpenAI。Mapbox 的原 Google 组映射为美国节点；365vpn.org 按域名后缀覆盖其子域。
 - 在分流资源列表单独启用/停用「Google非AI（美国）」，与 iOS 更新资源独立。不要设置资源强制策略，否则会覆盖 AI 与广告例外。
 - 四个资源顺序：iOS 更新 → Google 非 AI → 补充分流 → 统一分流。若使用分流匹配优化，资源也包含原有 Google 精确域名例外的对应覆盖规则。
 - 原 accounts.youtube.com 本地规则移入补充分流；停用 Google 资源后恢复原「自动选择」。搜索恢复常规自动选择，YouTube 恢复流媒体策略。其他规则保持原有行为。

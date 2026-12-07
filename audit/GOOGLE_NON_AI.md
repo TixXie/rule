@@ -22,3 +22,9 @@ python3 tools/build_google_non_ai_qx.py --source /私有目录/上一版 --outpu
 ```
 
 路由检查覆盖启用/停用、顺序/类型优先/后缀具体程度三种静态模型；不等于 QX 原生导入和设备业务验收。私有输出、配置和证书不能加入 Git。
+
+## 电脑新增分流同步
+
+`tools/desktop_route_additions.py` 保存用户要求同步的 17 条网站分流和 13 条 AI 分流，私有打包工具将其加入 filter_local。Mapbox 的原 Google 组映射为现有美国节点；365vpn.org 使用后缀规则覆盖根域及子域。Gemini 补充域名与 AI 关键词使用 OpenAI；Colab 和 Developer Profiles 同时保留明确域名，避免类型优先匹配时被 Google 通用后缀先匹配。未增加首页组、订阅、重写、MITM 或任务，已有分流行保留。
+
+新增路由检查在 Google 独立资源启用和停用、三种匹配模型下共 180 项断言。最新私有配置与更新前逐段比对，仅 filter_local 增加这 30 条及说明注释，其他段和两份备份保持原字节。
