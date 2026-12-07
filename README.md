@@ -12,6 +12,8 @@ Google 搜索、YouTube 等普通服务通过独立 [GoogleNonAI.list](https://r
 
 机场内部使用`url-latency-benchmark`：使用期间每600秒检查、50ms容差，空闲时不强制定时测速；自建两组继续使用`available`按候选顺序优先，全部 IX 在直连前，层内 A1 在 E2 前。机场仍需要在Final或业务组手动启用。
 
+当前交付目录只有 `Latest/主配置.conf` 一份主配置；包放 `Packages`，旧版本放 `Archive`，接入维护工具放 `Maintenance`。订阅全部使用 `#UA=1` 和解析器，Final 显示在 TikTok 后。IP 查询 v2 修正状态码类型兼容，错误时显示原因，设备实际显示仍需导入验证。
+
 ## 文件分工
 
 | 位置 | 内容 |

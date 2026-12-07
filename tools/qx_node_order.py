@@ -1,7 +1,7 @@
 """Apply IX-first node order without changing latency-based policies."""
 import re
 
-GEO_LOCATION = 'geo_location_checker=http://ip-api.com/json/?lang=en, https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/geo-location-en.js'
+GEO_LOCATION = 'geo_location_checker=http://ip-api.com/json/?lang=en, https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/geo-location-en-v2.js'
 
 
 def active(line):

@@ -33,6 +33,14 @@ python3 tools/build_google_non_ai_qx.py --source /私有目录/上一版 --outpu
 
 最新主配置通过 tools/english_qx.py 同步转换策略组、节点标签、资源标签及规则策略引用，注释保持中文；四个 dist/en 规则与中文规则的选择器逐条相同，只修改策略名称。原中文资源不变。
 
-IP 显示使用 ip-api.com 的 lang=en 响应，scripts/geo-location-en.js 仅格式化国旗、国家、城市、运营商、IP、地区和时区。格式化脚本在模拟数据下验证正常、缺省字段、错误 JSON、服务失败及 HTTP 错误，不代表设备端 API 连通性与 UI 验收。
+IP 显示使用 ip-api.com 的 lang=en 响应，scripts/geo-location-en-v2.js 仅格式化国旗、国家、城市、运营商、IP、地区和时区。格式化脚本在模拟数据下验证正常、缺省字段、错误 JSON、服务失败及 HTTP 错误，不代表设备端 API 连通性与 UI 验收。
 
 所有非 URL 测速组中的具体节点均按 IX 优先、层内 A1/E2/NovixLink 排序；组引用和测速组参数保留。OpenAI 初始候选改为美国 IX A1，已保存的手选状态可能仍需在客户端手动切换。
+
+## 当前交付目录与兼容修正
+
+最新私人入口固定为 QuantumultX/Latest/主配置.conf，下载包位于 Packages/QX_Latest_Private.zip；全部日期版本目录移入 Archive，逐文件核对哈希保留，维护工具单独放 Maintenance。包内原始备份和整理版来源在“历史备份”目录，不再与主配置并列。
+
+全部订阅保留原认证 URL 和启停状态，仅将片段参数统一为 UA=1，并设置 opt-parser=true；Final 组移动到 TikTok 后，规则末尾 final, Final 不变。
+
+归属地 v1 的严格数字状态码判断在 statusCode 为字符串 200 时可复现返回空结果，v2 根据有效 API 数据解析，不再依赖状态码类型；错误响应返回明确失败文字，使用新脚本地址避免继续使用 v1 缓存。当前 API 和脚本下载实测正常，但尚未观察到客户端实际状态码类型，不能断言这是“运行中”的唯一根因。用户选择自行导入，未修改当前 QX 运行配置或重连代理。

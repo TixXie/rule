@@ -3,7 +3,7 @@
 # 非测速组和本地节点均为IX优先，IX内A1先于E2，直连在后；英文名称、中文注释。
 
 [general]
-geo_location_checker=http://ip-api.com/json/?lang=en, https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/geo-location-en.js
+geo_location_checker=http://ip-api.com/json/?lang=en, https://raw.githubusercontent.com/TixXie/rule/quantumultx/scripts/geo-location-en-v2.js
 resource_parser_url=https://raw.githubusercontent.com/TixXie/rule/quantumultx/vendor/KOP-XIAO/QuantumultX/6d6c524109d60e57a188576e15d97028af967791/Scripts/resource-parser.js
 server_check_url=http://www.gstatic.com/generate_204
 server_check_timeout=5000
@@ -19,11 +19,11 @@ static=Self Hosted, @@SELF_NODES@@
 static=OpenAI, @@US_MANUAL_NODES@@, Airport US Auto, reject
 url-latency-benchmark=Airport Auto, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@METADATA_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
 url-latency-benchmark=Airport US Auto, resource-tag-regex=@@AIRPORT_REGEX@@, server-tag-regex=@@US_REGEX@@, check-interval=600, alive-checking=false, tolerance=50
-static=Final, Auto Select, Self Hosted, Airport Auto, reject
 static=Streaming, Auto Select, US Nodes, Airport Auto
 static=Social Media, Auto Select, US Nodes, Airport Auto
 static=Airport Services, Auto Select, Airport Auto
 static=TikTok, US Nodes, Airport US Auto
+static=Final, Auto Select, Self Hosted, Airport Auto, reject
 
 [server_remote]
 @@PRIVATE_SUBSCRIPTIONS@@
